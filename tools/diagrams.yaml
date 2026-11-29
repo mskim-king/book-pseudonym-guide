@@ -836,3 +836,220 @@ diagrams:
         text: 데이터는 살리고, 개인은 지키고!
       caption: 05~09장 · 결합, 안전조치, 사례, AI 시대, 해외 제도
     note: 법률 자문이 아닌 실무 안내입니다 — 세부 판단은 원문과 전문가 검토로 확인하세요
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p04-1-comic-delete.png
+    kicker: 04-1 · 삭제·부분삭제
+    layout: comic
+    columns: 2
+    title: '"혹시 몰라서" 받은 열이 *제일 위험*해요 — 삭제 4컷'
+    subtitle: 회원 데이터로 이탈 분석을 하던 날 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🗄️ 📋
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 이탈 분석용 데이터 받았어요! 이름, 휴대폰, 주소, 메모까지 다 있어요.
+      - who: 🦊
+        side: right
+        text: 이탈 분석에 이름이랑 휴대폰이 필요해?
+      caption: 첫 질문 — 목적에 꼭 필요한가?
+    - color: red
+      sfx: 싹둑!
+      scene: ✂️ 🪪 📵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 아니요… 이름·휴대폰 열은 통째로 지울게요. 주소는 구까지만 남기고요.
+      - who: 🦊
+        side: right
+        text: 그게 항목 삭제랑 부분 삭제야.
+      caption: 필요 없는 식별자는 처음부터 지우기
+    - color: amber
+      sfx: 숨은 범인
+      scene: 📝 🔍 😳
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 메모 칸도 열어 봐.
+      - who: 🐣
+        side: right
+        text: '"김OO 고객님 010-… 로 재연락 요청" 이런 게 잔뜩 있어요!'
+      caption: 자유 입력 칸에 숨은 식별자
+    - color: emerald
+      sfx: 깔끔!
+      scene: 🐣 📊 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 혼자 튀는 1명은 그 값만 비우고, 지운 비율도 기록했어요.
+      - who: 🦊
+        side: right
+        text: 분석에 필요한 건 살리고 위험한 건 지웠네. 완벽해!
+      caption: 행 삭제는 비율과 영향을 기록
+    note: 가장 강한 보호는 처음부터 받지 않는 것 — 목적에 필요 없는 항목은 요청하지 마세요
+
+  - file: p04-2-chat-bins.png
+    kicker: 04-2 · 범주화·라운딩
+    layout: chat
+    title: 37세는 *30대*로, 그런데 은퇴 연구는요?
+    subtitle: 구간 폭은 분석 목적에 맞춰 정합니다 (가상의 대화)
+    chat_title: 💬 데이터분석팀
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 나이를 전부 10세 단위로 바꿨어요! 37세 → 30대, 63세 → 60대 ✨
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 이번 과제가 은퇴 직후 소비 변화 분석이잖아. 60대 하나로 묶으면 은퇴 전후가 섞여.
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 아… 그럼 *60~64세, 65~69세*로 나눠야겠네요.
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 맞아. 대신 연소득 12억 같은 극단값은 *5억 원 이상*으로 묶고.
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 항목마다 범주화했으니 이제 안전하죠?
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 나이·지역·직업을 *조합*해서 혼자인 사람이 없는지 꼭 다시 봐야 해!
+      side: right
+    note: 범주화는 한 항목씩이 아니라 조합 기준으로 확인합니다
+
+  - file: p04-3-comic-mask.png
+    kicker: 04-3 · 마스킹
+    layout: comic
+    columns: 2
+    title: '가린 번호 두 장을 *합치면*? — 마스킹 4컷'
+    subtitle: 시스템마다 가리는 위치가 다르면 생기는 일 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🖥️ 📱
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 상담 화면엔 010-****-6789로 가려서 보여 줘요. 안전하죠?
+      - who: 🦊
+        side: right
+        text: 화면에 일부만 보여 줄 땐 마스킹이 딱이지.
+      caption: 화면 표시엔 마스킹
+    - color: red
+      sfx: 어라?
+      scene: 📄 ➕ 📄
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 근데 배송 시스템은 010-2345-****처럼 뒤를 가리던데?
+      - who: 🐣
+        side: right
+        text: 두 자료를 겹치면… 전체 번호가 보여요!
+      caption: 가리는 위치가 제각각이면 복원 위험
+    - color: amber
+      scene: 📏 🏢 📐
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 회사 전체 마스킹 규칙을 하나로 정할게요. 휴대폰은 가운데 4자리!
+      - who: 🦊
+        side: right
+        text: 이메일·카드번호·주소 규칙도 같이 정해 두자.
+      caption: 마스킹 위치는 조직 전체에 통일
+    - color: emerald
+      sfx: 정답!
+      scene: 🔑 🧾 📊
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 그리고 같은 고객 구매 이력 분석엔 마스킹 말고 가명ID를 써.
+      - who: 🐣
+        side: right
+        text: 끝 4자리가 같은 사람은 많으니까요!
+      caption: 추적이 필요하면 가명ID (04-4)
+    note: 마스킹은 '보여 주기'용, 분석·추적은 삭제·범주화·가명ID가 더 알맞습니다
+
+  - file: p04-4-chat-hash.png
+    kicker: 04-4 · 암호화·해시·토큰화
+    layout: chat
+    title: 해시로 바꿨으니 *못 알아보겠죠*?
+    subtitle: 키 없는 해시가 위험한 이유 (가상의 대화)
+    chat_title: 💬 데이터플랫폼팀
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 휴대폰 번호를 SHA-256으로 해시해서 외부 연구팀에 넘기려고요. 되돌릴 수 없으니 안전하죠? 🔒
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 휴대폰 번호는 경우의 수가 1억 개 정도야. 다 해시해서 비교하면 원래 번호를 찾을 수 있어.
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 헉… 그럼 어떻게 해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 비밀 키를 섞는 *HMAC*을 써. 키를 모르면 대입해 볼 수가 없어.
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 키는 어디 둬요? 데이터랑 같은 폴더에?
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 키는 *추가정보*라서 따로 보관! 그리고 프로젝트마다 다른 키를 써야 서로 이어 붙일 수 없어.
+      side: right
+    note: 같은 고객을 계속 구분해야 하면 키 기반 가명ID — 키와 대응표는 분리 보관합니다
+
+  - file: p04-5-comic-noise.png
+    kicker: 04-5 · 잡음 추가·무작위화
+    layout: comic
+    columns: 2
+    title: '조금 *흔들어도* 평균은 그대로 — 잡음 4컷'
+    subtitle: 병원 데이터에 잡음을 넣던 날 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🏥 📈
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 진료비에 ±5,000원 잡음을 넣고 만 원 단위로 반올림했어요.
+      - who: 🦊
+        side: right
+        text: 개인 금액은 흐려지지만 그룹 평균은 거의 그대로지.
+      caption: 개별 값은 흐리게, 전체 경향은 유지
+    - color: red
+      sfx: 엉망!
+      scene: 📅 🔀 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 입원일이랑 수술일에 따로따로 날짜 잡음을 넣었더니… 수술이 입원보다 먼저예요!
+      - who: 🦊
+        side: right
+        text: 한 사람의 날짜는 같은 폭으로 옮겨야 해.
+      caption: 한 사람 안에서는 일관되게
+    - color: amber
+      sfx: 들켰다
+      scene: 🔁 🧮 🕵️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 같은 데이터에 매번 새 잡음을 넣어 여러 번 내보내면?
+      - who: 🐣
+        side: right
+        text: 여러 번 받은 값을 평균 내면 원래 값에 가까워지겠네요!
+      caption: 잡음은 한 번만, 결과를 고정
+    - color: emerald
+      sfx: 균형!
+      scene: ⚖️ 🤝 📊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 잡음 크기는 분석 담당자랑 같이 정하고 기록할게요.
+      - who: 🦊
+        side: right
+        text: 너무 작으면 보호가 안 되고, 너무 크면 분석이 안 돼.
+      caption: 보호와 정확도 사이의 균형
+    note: 수학적으로 보호 수준을 보장해야 하면 차분 프라이버시(04-8)를 검토하세요
