@@ -75,6 +75,8 @@ chapters:
       - { slug: lead-cases,     title: 가명정보 결합 선도사례로 보는 활용법, tags: [결합, 사례] }
       - { slug: finance-combination, title: 금융 분야 결합 (데이터전문기관), tags: [결합, 금융] }
       - { slug: national-support, title: 국가가 지원하는 가명정보 활용 제도, tags: [결합, 지원제도, 안심구역] }
+      - { slug: health-combination, title: 보건의료 분야 결합 (보건복지부 지정 결합전문기관), tags: [결합, 보건의료] }
+      - { slug: other-combination, title: 공공·기타 분야 결합과 분야별 비교, tags: [결합, 공공, 분야별] }
 
   - id: "06"
     slug: security
