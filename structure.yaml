@@ -38,6 +38,7 @@ chapters:
       - { slug: sector,       title: 분야별 가이드라인 (보건의료·금융 등), tags: [가이드라인, 분야별] }
       - { slug: penalty,      title: 위반 시 제재 (재식별 금지 등), tags: [제재] }
       - { slug: amendments-2026, title: 2026년 법 개정과 진행 중인 입법, tags: [법령, 개정, 입법동향] }
+      - { slug: health-guideline-2026, title: 보건의료데이터 활용 가이드라인 전부개정 (2026.11.·LLM 기준), tags: [가이드라인, 보건의료, LLM, 개정] }
 
   - id: "03"
     slug: process
