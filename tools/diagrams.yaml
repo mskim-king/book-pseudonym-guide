@@ -1483,3 +1483,286 @@ diagrams:
         text: '제3자에게 줄 땐 계약서에 재식별 금지 조항도 꼭 넣고.'
       caption: 교육·서약·계약으로 예방
     note: 과징금 상한과 요건은 개정될 수 있습니다 — 국가법령정보센터의 현행 조문과 시행령을 확인하세요
+
+  # ---------- 07장 활용 사례 만화 (형광펜 키워드) ----------
+  - file: p07-1-comic-cancer.png
+    kicker: 07-1 · 보건의료 분야 사례
+    layout: comic
+    columns: 2
+    title: '병원과 통계 기관이 *손잡으면* — 보건의료 4컷'
+    subtitle: 치료 기록과 사망 원인을 합쳐야 답이 나오는 질문 (실제 선도사례를 바탕으로 한 가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🏥 💊 ❓
+      bubbles:
+      - who: 🧑‍⚕️
+        side: left
+        text: '이 항암제가 실제로 *생존*에 도움이 됐을까요? 우리 병원엔 치료 기록만 있어요.'
+      - who: 🦊
+        side: right
+        text: '사망 원인 정보는 다른 기관에 있지. 그래서 *결합*이 필요해.'
+      caption: 한 기관으로는 답할 수 없는 질문
+    - color: teal
+      scene: 🎭 🔐 🏛️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '각자 *가명처리*를 하고, 결합전문기관에서 합쳐. 이름은 아무도 안 봐.'
+      - who: 🐣
+        side: right
+        text: '진단일·사망일은 *경과 일수*로 바꾸고, 희귀 암종은 상위 분류로 묶고요!'
+      caption: 날짜·희귀 암종이 가장 큰 위험
+    - color: amber
+      scene: 📊 📈 🔍
+      bubbles:
+      - who: 🧑‍⚕️
+        side: left
+        text: '결과는 *통계표*로만 받아요. 개인 단위 기록은 반출하지 않고.'
+      - who: 🐣
+        side: right
+        text: '그래도 치료 효과와 사망 위험 요인을 볼 수 있네요!'
+      caption: 결과만 밖으로
+    - color: emerald
+      sfx: 주목!
+      scene: ⚖️ 📜 🕰️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '사망한 환자의 의료정보도 쓸 수 있게 하는 법이 생겼다던데요?'
+      - who: 🦊
+        side: right
+        text: '디지털 헬스케어법은 아직 *국회 심의 중*이야. 확정 전까지는 지금 기준대로!'
+      caption: 사망자 의료정보 특례는 미확정 (02-5)
+    note: 의료 데이터는 날짜·희귀질환·자유 기술 기록이 핵심 위험 — 보건의료 데이터 활용 가이드라인을 함께 따릅니다
+
+  - file: p07-2-comic-credit.png
+    kicker: 07-2 · 금융 분야 사례
+    layout: comic
+    columns: 2
+    title: '사회초년생도 *공정한 신용점수*를 — 금융 4컷'
+    subtitle: 통신요금 납부 이력이 신용평가에 도움이 될까? (가상 시나리오)
+    panels:
+    - color: red
+      sfx: 억울!
+      scene: 🐣 💳 📉
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '대출 이력이 없어서 *신용점수*가 낮대요. 월세랑 통신요금은 한 번도 안 밀렸는데…'
+      - who: 🦊
+        side: right
+        text: '그런 *성실 납부 이력*이 신용 예측에 도움이 되는지 연구해 볼 수 있어.'
+      caption: 금융 이력이 짧은 사람의 고민
+    - color: indigo
+      scene: 🏦 📱 🔐
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '금융회사는 상환 이력, 통신사는 납부 이력을 각자 *가명처리*해.'
+      - who: 🐣
+        side: right
+        text: '금액은 1천만 원 단위 구간, 날짜는 월 단위로요!'
+      caption: 세밀한 숫자는 구간으로
+    - color: teal
+      scene: 🧪 🔗 🗑️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '금융은 *데이터전문기관*을 거쳐. *샘플링 결합*으로 결합률부터 확인하고.'
+      - who: 🐣
+        side: right
+        text: '결합이 끝나면 결합키는 삭제하거나 대체키로 바꾸고요.'
+      caption: 금융 분야는 신용정보법 절차 (05-5)
+    - color: emerald
+      sfx: 공정!
+      scene: 📊 ⚖️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '납부 이력을 넣은 모형과 안 넣은 모형의 *예측력*을 비교했어요!'
+      - who: 🦊
+        side: right
+        text: '좋은 연구 결과도 특정인을 대상으로 쓰면 안 돼. *통계·연구 목적* 안에서만.'
+      caption: 목적 안에서만 활용
+    note: 금융 데이터는 금액·거래 시각처럼 세밀한 수치가 많아 범주화와 구간화가 특히 중요합니다
+
+  - file: p07-3-comic-charger.png
+    kicker: 07-3 · 공공 분야 사례
+    layout: comic
+    columns: 2
+    title: '충전소는 *어디에* 지어야 할까? — 공공 4컷'
+    subtitle: 데이터로 정책의 위치와 효과를 찾는 공공 사례 (선도사례를 바탕으로 한 가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🚗 🔌 😩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '전기차를 샀는데 회사 근처에 *충전기*가 늘 꽉 차 있어요.'
+      - who: 🦊
+        side: right
+        text: '그래서 시청에서 충전 수요를 예측하는 과제를 했지.'
+      caption: 시민의 불편이 정책 질문으로
+    - color: teal
+      scene: 🗺️ ⏰ 📊
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '지역·시간대별 *이동량*과 기존 충전소 이용량을 합쳐서 보면 부족한 곳이 보여.'
+      - who: 🐣
+        side: right
+        text: '개인 이동 경로가 아니라 *시군구·시간대 단위*로 묶어서 보는 거죠?'
+      caption: 개인이 아니라 지역 단위로
+    - color: amber
+      scene: ♿ 🏛️ 📈
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '복지 서비스를 받은 사람과 안 받은 사람의 이후 삶을 비교하면 *정책 효과*도 볼 수 있어.'
+      - who: 🐣
+        side: right
+        text: '희귀한 장애 유형이랑 작은 지역이 겹치면 위험하니까 범주를 넓혀야겠네요.'
+      caption: 민감한 집단일수록 더 신중하게
+    - color: emerald
+      sfx: 반영!
+      scene: 🏗️ 🔌 😊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '분석 결과로 업무지구에 충전기가 늘었대요!'
+      - who: 🦊
+        side: right
+        text: '*공익성*이 분명하면 결합 필요성을 설명하기 쉽고, 결과를 바로 정책에 쓸 수 있어.'
+      caption: 결과는 통계표로, 정책에 반영
+    note: 공공 과제는 공익성이 분명해 결합 필요성을 설명하기 쉽습니다 — 결과는 통계표 형태로 공개합니다
+
+  - file: p07-4-chat-start.png
+    kicker: 07-4 · 사례에서 배우는 활용 증진 전략
+    layout: chat
+    title: '가명정보, *어디서부터* 시작해요?'
+    subtitle: 흔한 장애물과 해결법을 대화로 (가상의 대화)
+    chat_title: 💬 데이터 활용 TF
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '가명정보 결합을 해 보고 싶은데, 절차가 복잡해서 엄두가 안 나요 😵'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '먼저 *질문*부터 정해. 한 기관 데이터로는 답할 수 없는 질문이 결합의 이유야.'
+      side: right
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '결합할 상대 기관은 어떻게 찾아요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*선도사례 공모*나 수요조사에 참여하면 매칭 기회가 있어. 가명정보 지원 플랫폼도 보고.'
+      side: right
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '본 결합 전에 잘될지 미리 알 수 있어요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*작게 시험*해. 샘플링 결합이나 합성데이터로 확인하고, 처리 내역은 템플릿으로 남겨서 다음에 재사용!'
+      side: right
+    note: 질문부터 → 지원 제도 활용 → 작게 시험 → 기록과 재사용 → 신뢰 확보
+
+  # ---------- 02-5 2026년 법 개정과 진행 중인 입법 ----------
+  - file: p02-5-quest-status.png
+    kicker: 02-5 · 2026년 법 개정과 진행 중인 입법
+    layout: quest
+    columns: 3
+    start_label: 2026
+    goal_label: 2027~
+    title: 가명정보 관련 법, *지금 어디까지* 왔나
+    subtitle: ✅ 시행 중 · 🗓 공포·시행 예정 · 🟠 국회 심의 중 (2026-12-03 확인)
+    stages:
+    - icon: 🤖
+      title: 인공지능 기본법
+      desc: '✅ *시행 중*
+
+        2026.1.22.'
+      color: teal
+    - icon: 📘
+      title: 가명정보 가이드라인
+      desc: '✅ 전면 개정
+
+        2026.3.31. *위험도 기반*'
+      color: indigo
+    - icon: ⚖️
+      title: 과징금 강화 개정
+      desc: '✅ *시행 중* 2026.9.11.
+
+        최대 매출 10%'
+      color: red
+    - icon: 🧠
+      title: AI 개발 특례
+      desc: '🗓 공포 2026.9.8.
+
+        *2027.3.9. 시행*'
+      color: violet
+      xp: 제28조의12~15
+    - icon: 🛡️
+      title: ISMS-P 의무화
+      desc: '🗓 *2027.7.1.* 적용
+
+        대상은 시행령에서'
+      color: amber
+    - icon: 🏥
+      title: 디지털헬스케어법
+      desc: '🟠 *국회 심의 중*
+
+        사망자 의료정보 특례'
+      color: emerald
+      xp: 소위 통과 12.1.
+    note: 시행 전 조문은 처리 근거가 되지 않습니다 — 상태가 바뀌면 이 페이지와 날짜를 갱신합니다
+
+  - file: p02-5-comic-pending.png
+    kicker: 02-5 · 2026년 법 개정과 진행 중인 입법
+    layout: comic
+    columns: 2
+    title: '"법이 통과됐대요!" — *어느 단계*인지 먼저 확인'
+    subtitle: 뉴스 제목만 보고 바로 적용하면 안 되는 이유 (가상의 장면)
+    panels:
+    - color: red
+      sfx: 속보!
+      scene: 📰 🏥 🎉
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '사망자 의료정보 법이 국회를 통과했대요! 내일부터 연구에 써도 되죠?'
+      - who: 🦊
+        side: right
+        text: '잠깐, 통과한 건 *소위원회*야. 아직 법이 아니야.'
+      caption: 뉴스 제목의 '통과'는 여러 단계
+    - color: indigo
+      scene: 🏛️ ➡️ 📜
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '소위 → 상임위 전체회의 → *법사위* → 본회의 → 공포 → 시행. 아직 앞쪽이야.'
+      - who: 🐣
+        side: right
+        text: '본회의를 통과해도 시행일까지는 또 기다려야 하네요.'
+      caption: 입법 단계를 확인
+    - color: violet
+      scene: 🧠 🗓️ ⏳
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'AI 특례는 공포됐다던데, 그건 지금 써도 돼요?'
+      - who: 🦊
+        side: right
+        text: '*2027년 3월 9일* 시행이야. 그 전엔 처리 근거가 될 수 없어.'
+      caption: 공포와 시행은 다릅니다
+    - color: emerald
+      sfx: 체크!
+      scene: ✅ 📋 🔁
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 지금은 *현행법*과 가이드라인대로 하고, 상태는 계속 확인할게요.'
+      - who: 🦊
+        side: right
+        text: '좋아. 확정되면 하위 법령·고시까지 보고 절차를 바꾸자.'
+      caption: 현행 기준으로 하고, 변화는 추적
+    note: 입법 상태는 국회 의안정보시스템, 공포·시행은 국가법령정보센터에서 확인합니다

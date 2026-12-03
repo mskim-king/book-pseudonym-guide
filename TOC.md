@@ -9,6 +9,7 @@
   - [02-2. 가명정보 처리 가이드라인 요약](pages/02-2-guideline.md)
   - [02-3. 분야별 가이드라인 (보건의료·금융 등)](pages/02-3-sector.md)
   - [02-4. 위반 시 제재 (재식별 금지 등)](pages/02-4-penalty.md)
+  - [02-5. 2026년 법 개정과 진행 중인 입법](pages/02-5-amendments-2026.md)
 - [04. 가명처리 기법](pages/04-techniques.md)
   - [04-1. 삭제·부분삭제](pages/04-1-deletion.md)
   - [04-2. 범주화·라운딩](pages/04-2-generalization.md)
