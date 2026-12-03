@@ -1766,3 +1766,51 @@ diagrams:
         text: '좋아. 확정되면 하위 법령·고시까지 보고 절차를 바꾸자.'
       caption: 현행 기준으로 하고, 변화는 추적
     note: 입법 상태는 국회 의안정보시스템, 공포·시행은 국가법령정보센터에서 확인합니다
+
+  - file: p02-5-quest-healthcare.png
+    kicker: 02-5 · 디지털헬스케어법 진행 상황
+    layout: quest
+    columns: 3
+    start_label: 발의
+    goal_label: 시행
+    title: 디지털헬스케어법, *지금 2단계*
+    subtitle: 사망자 의료정보 2차 활용 특례 포함 · 2026-12-03 기준 (보도 내용)
+    stages:
+    - icon: 📝
+      title: ① 법안 발의
+      desc: '✅ *4건* 병합
+
+        권칠승·안상훈·서영석·전진숙'
+      color: teal
+    - icon: 🔎
+      title: ② 복지위 소위
+      desc: '✅ *2026.12.1.* 대안 의결
+
+        ← 지금 여기'
+      color: emerald
+      xp: 현재 단계
+    - icon: 🏛️
+      title: ③ 복지위 전체회의
+      desc: '⏳ *남음*
+
+        일정 미확정'
+      color: amber
+    - icon: ⚖️
+      title: ④ 법제사법위원회
+      desc: '⏳ 남음
+
+        체계·자구 심사'
+      color: indigo
+    - icon: 🗳️
+      title: ⑤ 본회의
+      desc: '⏳ 남음
+
+        의결되면 정부 이송'
+      color: violet
+    - icon: 📜
+      title: ⑥ 공포·시행
+      desc: '⏳ 남음
+
+        *시행일*은 부칙에서'
+      color: red
+    note: 본회의 의결 전까지는 내용이 바뀌거나 폐기될 수 있습니다 — 지금은 현행 개인정보 보호법과 보건의료 데이터 활용 가이드라인 기준
