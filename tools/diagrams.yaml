@@ -1814,3 +1814,783 @@ diagrams:
         *시행일*은 부칙에서'
       color: red
     note: 본회의 의결 전까지는 내용이 바뀌거나 폐기될 수 있습니다 — 지금은 현행 개인정보 보호법과 보건의료 데이터 활용 가이드라인 기준
+
+  # ========== 2026-12-04 만화 보강 (형광펜) ==========
+  - file: p01-2-comic-data3.png
+    kicker: 01-2 · 도입 배경
+    layout: comic
+    columns: 2
+    title: '데이터는 쌓이는데 쓸 수가 없다? — *데이터 3법* 4컷'
+    subtitle: 2020년 개정 전후로 무엇이 달라졌나 (가상의 장면)
+    panels:
+    - color: red
+      sfx: 답답!
+      scene: 🗄️ 🔒 😩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '연구에 쓰려고 하면 *동의*를 다시 받아야 한다고요? 수백만 명한테요?'
+      - who: 🦊
+        side: right
+        text: '2020년 전엔 그런 고민이 많았어. 기준도 법마다 흩어져 있었고.'
+      caption: 활용 기준이 불분명했던 시절
+    - color: indigo
+      scene: 📘 📗 📙
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '그래서 개인정보 보호법·정보통신망법·신용정보법을 함께 고쳤어. 그게 *데이터 3법*.'
+      - who: 🐣
+        side: right
+        text: '세 법을 한꺼번에 바꿔서 3법이군요!'
+      caption: 세 법률을 함께 개정
+    - color: teal
+      scene: 🎭 📊 🔬
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '*2020년 8월 5일*부터 가명정보가 생겼지. 통계·연구·공익적 기록보존이면 동의 없이 쓸 수 있어.'
+      - who: 🐣
+        side: right
+        text: '대신 누군지 알아보면 안 되는 거죠?'
+      caption: 가명정보 처리 특례 신설
+    - color: emerald
+      sfx: 균형!
+      scene: ⚖️ 🛡️ 📈
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '맞아. 목표는 *보호와 활용의 균형*이야. 재식별 금지·안전조치가 그 짝이고.'
+      - who: 🐣
+        side: right
+        text: '혜택이 큰 만큼 책임도 크네요.'
+      caption: 보호와 활용의 균형
+    note: 데이터 3법 = 개인정보 보호법 · 정보통신망법 · 신용정보법 개정 (2020.8.5. 시행)
+
+  - file: p02-1-quest-articles.png
+    kicker: 02-1 · 가명정보 특례 조항
+    layout: quest
+    columns: 3
+    start_label: 입장
+    goal_label: 클리어!
+    title: 가명정보 *조문 던전* 탐험 지도
+    subtitle: 방마다 지켜야 할 규칙이 있습니다 — 차례대로 깨 보세요
+    stages:
+    - icon: 🚪
+      title: 제28조의2 · 처리
+      desc: '*통계·연구·기록보존*
+
+        이면 동의 없이 OK'
+      color: teal
+    - icon: 🔗
+      title: 제28조의3 · 결합
+      desc: '결합은 꼭
+
+        *결합전문기관*에서'
+      color: indigo
+    - icon: 🔐
+      title: 제28조의4 · 안전조치
+      desc: '*추가정보 분리*
+
+        처리 기록·기간'
+      color: violet
+    - icon: 🚫
+      title: 제28조의5 · 금지
+      desc: '*재식별 금지*
+
+        생기면 중지·회수·파기'
+      color: red
+      xp: 보스 방!
+    - icon: 📋
+      title: 제28조의7 · 적용 범위
+      desc: '열람·정정·삭제 요구 등
+
+        일부 조항 *적용 제외*'
+      color: amber
+    - icon: 💰
+      title: 제64조의2 · 과징금
+      desc: '어기면 *과징금*
+
+        최대 매출 10% (02-4)'
+      color: emerald
+    note: 조문 번호와 문구는 국가법령정보센터 현행 원문으로 확인 — 2027.3.9.부터는 제5절(AI 특례) 방이 하나 더 생깁니다
+
+  - file: p02-3-comic-sector.png
+    kicker: 02-3 · 분야별 가이드라인
+    layout: comic
+    columns: 2
+    title: '같은 가명정보, *분야마다* 규칙이 달라요'
+    subtitle: 의료·금융·일반 데이터를 함께 쓰려는 팀의 하루 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🏥 💳 🛒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '진료 기록이랑 카드 결제랑 쇼핑 기록을 다 합쳐서 분석하고 싶어요!'
+      - who: 🦊
+        side: right
+        text: '좋은 질문인데, 데이터마다 *따르는 법과 기관*이 달라.'
+      caption: 분야가 섞이면 규칙도 섞인다
+    - color: red
+      scene: 🩺 🧬 📅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '진료 기록은 *민감정보*야. 보건의료 데이터 활용 가이드라인과 심의를 거쳐.'
+      - who: 🐣
+        side: right
+        text: '희귀질환이랑 날짜가 특히 위험하다고 했죠!'
+      caption: 보건의료 — 심의 절차 강조
+    - color: amber
+      scene: 🏦 🔑 📑
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '카드 결제는 *신용정보법*. 결합은 금융위가 지정한 데이터전문기관에서.'
+      - who: 🐣
+        side: right
+        text: '결합키는 결합 후 삭제하거나 대체키로 바꾸고요.'
+      caption: 금융 — 데이터전문기관
+    - color: emerald
+      sfx: 상담!
+      scene: ☎️ 🗺️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '이렇게 복잡하면 어디서부터 해야 해요?'
+      - who: 🦊
+        side: right
+        text: '*기획 단계에 상담*부터! 기관이 어떤 법이 적용되는지 같이 봐 줘.'
+      caption: 분야가 겹치면 두 규정 모두 확인
+    note: 보건의료 = 보건의료 데이터 활용 가이드라인 · 금융 = 신용정보법·데이터전문기관 · 겹치면 모두 확인
+
+  - file: p02-4-chat-tenpercent.png
+    kicker: 02-4 · 위반 시 제재
+    layout: chat
+    title: '"과징금이 *10%*까지요?" — 바뀐 제재 한눈에'
+    subtitle: 2026.9.11. 시행된 개정 내용을 대화로 (가상의 대화)
+    chat_title: 💬 개인정보보호팀
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '과징금 상한이 매출액 3%라고 배웠는데 뉴스엔 10%래요 😳'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '2026년 9월 11일부터 반복적이거나 중대한 위반엔 *최대 10%*까지 매길 수 있게 됐어.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '어떤 경우가 중대한 위반이에요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '보도로는 3년 안에 고의·중과실로 *반복 위반*하거나 1천만 명 넘게 피해가 난 경우 등이야. 정확한 요건은 조문으로 확인!'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '줄여 주는 경우도 있어요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '개인정보 보호에 *투자*한 기업은 고의·중과실이 아닌 사고에서 감경받을 수 있어. 평소 안전조치가 곧 보험이야 🛡️'
+      side: right
+    note: 재식별 목적 처리도 과징금 대상 — 예방 투자와 기록이 가장 좋은 대비입니다
+
+  - file: p04-6-comic-diversity.png
+    kicker: 04-6 · 프라이버시 모델
+    layout: comic
+    columns: 2
+    title: 'k명이 숨어도 *병명이 다 같으면*? — k·l·t 4컷'
+    subtitle: k-익명성의 빈틈을 l-다양성·t-근접성이 메우는 과정 (가상의 데이터)
+    panels:
+    - color: teal
+      sfx: 안심?
+      scene: 👥 👥 👥
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '"30대·서울" 그룹에 5명이 있어요. *k-익명성* k=5니까 안전하죠?'
+      - who: 🦊
+        side: right
+        text: '누가 누군지는 못 고르지. 그런데 그 5명의 병명을 봐.'
+      caption: k-익명성 — 최소 k명이 같아 보이게
+    - color: red
+      sfx: 헉!
+      scene: 🩺 🩺 🩺
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '5명 모두 같은 병이네요! 그럼 이 그룹에 속한 걸 알면 병명이 다 드러나요.'
+      - who: 🦊
+        side: right
+        text: '그게 *동질성 공격*이야. k만으로는 막을 수 없어.'
+      caption: 민감한 값이 모두 같으면 위험
+    - color: indigo
+      scene: 🌈 🩺 💊
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '그래서 그룹마다 민감한 값이 *l가지 이상* 섞이게 하는 게 *l-다양성*.'
+      - who: 🐣
+        side: right
+        text: '병명이 적어도 3가지면 l=3이군요!'
+      caption: l-다양성 — 민감한 값을 다양하게
+    - color: emerald
+      sfx: 균형!
+      scene: 📊 ⚖️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그래도 3가지가 다 심각한 병이면 또 짐작이 되잖아요?'
+      - who: 🦊
+        side: right
+        text: '그래서 그룹 분포가 *전체 분포와 가깝게* — 그게 *t-근접성*이야.'
+      caption: t-근접성 — 전체와 비슷한 분포
+    note: k-익명성(숨기) → l-다양성(섞기) → t-근접성(전체와 닮기) · 수학적 보장이 필요하면 차분 프라이버시(04-8)
+
+  - file: p05-4-comic-leadcase.png
+    kicker: 05-4 · 결합 선도사례
+    layout: comic
+    columns: 2
+    title: '스팸 문자, *누가* 가장 많이 받을까? — 선도사례 4컷'
+    subtitle: 1기 스팸 실태 연구를 바탕으로 한 가상의 장면
+    panels:
+    - color: red
+      sfx: 띵동!
+      scene: 📱 📨 😤
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '오늘만 스팸 문자가 다섯 통이에요. 저만 이런가요?'
+      - who: 🦊
+        side: right
+        text: '그걸 데이터로 확인한 *선도사례*가 있어.'
+      caption: 생활 속 질문에서 출발
+    - color: indigo
+      scene: 🛡️ 📡 🔗
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '스팸 신고정보에 통신사 가입정보(연령·성별 등)를 *결합*했지.'
+      - who: 🐣
+        side: right
+        text: '신고 기록만으로는 어떤 사람이 피해를 보는지 모르니까요!'
+      caption: 서로 다른 기관의 데이터
+    - color: teal
+      scene: 🎭 🏛️ 📊
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '각자 가명처리하고 결합전문기관에서 합친 뒤 *통계*로만 봤어.'
+      - who: 🐣
+        side: right
+        text: '연령·성별에 따른 피해 실태가 보이겠네요.'
+      caption: 결과는 통계로
+    - color: emerald
+      sfx: 예방!
+      scene: 🧓 🛡️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '결과가 있으면 어느 연령대에 *예방 교육*을 할지 정할 수 있겠어요!'
+      - who: 🦊
+        side: right
+        text: '맞아. 좋은 결합은 *질문이 분명*할 때 나와.'
+      caption: 결과가 정책·서비스로
+    note: 1기(2021) 5대 분야 · 2기(2022) 4대 중점 과제 — 질문이 분명할수록 결합 설계가 쉬워집니다
+
+  - file: p05-6-chat-support.png
+    kicker: 05-6 · 국가 지원 제도
+    layout: chat
+    title: '혼자 끙끙대지 말고 *나라 도움*부터'
+    subtitle: 상황별로 고르는 가명정보 지원 제도 (가상의 대화)
+    chat_title: 💬 스타트업 데이터팀
+    messages:
+    - name: 대표 하늘
+      avatar: 🐣
+      text: '가명처리를 처음 해 보는데 전문가가 없어요 😥'
+    - name: 멘토 도윤
+      avatar: 🦊
+      text: '*가명정보 지원 플랫폼*이랑 지역 가명정보 활용 지원센터 컨설팅부터 받아 봐.'
+      side: right
+    - name: 대표 하늘
+      avatar: 🐣
+      text: '원본에 가까운 데이터로 오래 분석해야 하면요?'
+    - name: 멘토 도윤
+      avatar: 🦊
+      text: '*안전한 분석 공간*을 써. 개인정보 이노베이션 존이나 데이터안심구역 같은 곳.'
+      side: right
+    - name: 대표 하늘
+      avatar: 🐣
+      text: '새 서비스가 법에 맞는지 애매할 때는요?'
+    - name: 멘토 도윤
+      avatar: 🦊
+      text: '*사전적정성 검토제*로 미리 물어봐. 공공 통계·의료·금융은 분야별 원격 분석 시스템도 있어 👍'
+      side: right
+    note: 처음이면 컨설팅 → 정밀 분석은 안전한 분석 공간 → 법적 불확실성은 사전적정성 검토
+
+  - file: p05-7-comic-health.png
+    kicker: 05-7 · 보건의료 분야 결합
+    layout: comic
+    columns: 2
+    title: '건강보험 데이터와 *암 등록 정보*를 합치려면?'
+    subtitle: 보건의료 분야 결합 절차 4컷 (가상의 연구 장면)
+    panels:
+    - color: indigo
+      scene: 🔬 🏥 📋
+      bubbles:
+      - who: 🧑‍⚕️
+        side: left
+        text: '암 환자의 소득 수준과 치료 결과의 관계를 보고 싶어요.'
+      - who: 🦊
+        side: right
+        text: '건강보험 자료와 암 등록 정보를 합쳐야겠네. 먼저 기관 *내부 심의*부터.'
+      caption: 과학적 연구인지 먼저 심의
+    - color: teal
+      scene: 📝 📨 🏛️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '연구계획서, 데이터 제공기관 승인서, 결합신청서를 *결합전문기관*에 내.'
+      - who: 🐣
+        side: right
+        text: '보건의료 분야는 복지부가 지정한 기관이죠?'
+      caption: 결합 신청
+    - color: violet
+      scene: 🔑 🧩 🔐
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '*결합 적정성 심의*를 통과하면, 결합키관리기관과 결합키를 맞춰 합쳐.'
+      - who: 🐣
+        side: right
+        text: '이름이 아니라 결합키로 연결하니까 누군지는 안 보이고요.'
+      caption: 심의 → 결합키 → 결합
+    - color: emerald
+      sfx: 반출 심사!
+      scene: 🔍 📊 🚪
+      bubbles:
+      - who: 🧑‍⚕️
+        side: left
+        text: '결과는 바로 가져가면 되나요?'
+      - who: 🦊
+        side: right
+        text: '*반출 심의*를 거쳐. 필요하면 추가 가명·익명처리 후, 아니면 기관 안 분석 공간에서!'
+      caption: 반출 전 식별 가능성 확인
+    note: 내부 심의 → 결합 신청 → 결합 적정성 심의 → 결합 → 반출 심의 — 기관별 세부 절차는 복지부 결합전문기관 안내로 확인
+
+  - file: p05-7-quest-flow.png
+    kicker: 05-7 · 보건의료 분야 결합
+    layout: quest
+    columns: 3
+    start_label: 준비
+    goal_label: 분석!
+    title: 보건의료 데이터 결합 *6단계* 퀘스트
+    subtitle: 의료 데이터는 민감정보 — 심의가 두 번 있습니다 (일반적인 흐름)
+    stages:
+    - icon: 🎯
+      title: ① 기획·데이터 선정
+      desc: '결합 목적·항목 정하고
+
+        *결합키 방식* 협의'
+      color: teal
+    - icon: 🧑‍⚖️
+      title: ② 기관 내부 심의
+      desc: '*과학적 연구* 해당 여부
+
+        안전성 검토'
+      color: indigo
+    - icon: 📨
+      title: ③ 결합 신청
+      desc: '연구계획서·승인서
+
+        *결합신청서* 제출'
+      color: violet
+    - icon: 🧩
+      title: ④ 적정성 심의·결합
+      desc: '*결합 적정성* 심의 후
+
+        결합키로 결합'
+      color: amber
+      xp: 심의 1
+    - icon: 🚪
+      title: ⑤ 반출 심의
+      desc: '*식별 가능성* 확인
+
+        추가 가명·익명처리'
+      color: red
+      xp: 심의 2
+    - icon: 📊
+      title: ⑥ 분석·파기
+      desc: '분석 공간 또는 반출
+
+        기간 끝나면 *파기*'
+      color: emerald
+    note: 「보건의료 데이터 활용 가이드라인」과 보건복지부 결합전문기관 안내를 함께 확인합니다
+
+  - file: p05-8-comic-others.png
+    kicker: 05-8 · 공공·기타 분야 결합
+    layout: comic
+    columns: 2
+    title: '복지·교통·통신 데이터는 *어디서* 합쳐요?'
+    subtitle: 분야별 결합전문기관을 찾는 방법 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🚌 🏛️ 📡
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '교통 데이터랑 복지 데이터를 합치고 싶은데, 금융도 의료도 아니에요.'
+      - who: 🦊
+        side: right
+        text: '그럼 *일반 분야*야. 개인정보위나 관계부처가 지정한 결합전문기관을 찾으면 돼.'
+      caption: 금융·의료가 아니면 일반 결합 절차
+    - color: teal
+      scene: 🤝 🏢 🗂️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '사회복지·지능정보·도로 등 *분야별*로 지정된 기관이 있어. 2025년 보도 기준 22곳 정도야.'
+      - who: 🐣
+        side: right
+        text: '우리 데이터 분야에 맞는 곳을 고르면 되겠네요.'
+      caption: 분야 전문성이 있는 기관 선택
+    - color: amber
+      scene: ⏳ 📜 🔄
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '작년에 본 기관 목록 그대로 써도 되죠?'
+      - who: 🦊
+        side: right
+        text: '지정 *유효기간은 3년*이고 취소되는 곳도 있어. 신청 전에 *최신 목록* 확인!'
+      caption: 지정은 바뀝니다
+    - color: emerald
+      sfx: 확인!
+      scene: 🌐 ☎️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '목록은 어디서 봐요?'
+      - who: 🦊
+        side: right
+        text: '개인정보위 *결합 지원 누리집*과 가명정보 지원 플랫폼. 상담부터 받자!'
+      caption: 공식 누리집에서 최신 목록
+    note: 일반·공공 분야 = 결합전문기관 · 보건의료 = 복지부 지정 기관(05-7) · 금융 = 데이터전문기관(05-5)
+
+  - file: p09-1-chat-domain.png
+    kicker: 09-1 · EU GDPR과 EDPB 지침
+    layout: chat
+    title: '유럽에서도 가명정보는 *개인정보*예요'
+    subtitle: EDPB 가명처리 지침의 핵심을 대화로 (가상의 대화)
+    chat_title: 💬 글로벌 프로젝트방
+    messages:
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: '유럽 파트너가 가명처리했으니 개인정보가 아니라고 하던데요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: 'GDPR에서는 추가정보로 다시 연결할 수 있으니 *여전히 개인정보*야.'
+      side: right
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: '그럼 가명처리는 왜 하는 거예요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*위험을 줄이는 수단*이라서. 설계 단계 보호, 보안, 연구 목적 처리에 도움이 돼.'
+      side: right
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: 'EDPB 지침에서 꼭 기억할 건요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*가명처리 영역*! 누구로부터 숨기는지 범위를 정하고, 키를 그 밖에 안전하게 두는 거야 🔑'
+      side: right
+    note: GDPR — 가명처리 데이터도 개인정보 · EDPB 01/2025 — 가명처리 영역·키 관리
+
+  - file: p09-2-comic-srb.png
+    kicker: 09-2 · EU 사법재판소 SRB 판결
+    layout: comic
+    columns: 2
+    title: '받는 쪽에겐 *개인정보가 아닐 수도*?'
+    subtitle: SRB 판결(2025.9.4.)을 쉽게 풀어 본 장면 (실제 사건을 바탕으로 한 설명)
+    panels:
+    - color: indigo
+      scene: 🏦 📝 🔢
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 'SRB가 주주·채권자 의견에 이름 대신 *영숫자 코드*를 붙였어.'
+      - who: 🐣
+        side: right
+        text: '그걸 외부 회계법인에 넘겼고요?'
+      caption: 코드가 붙은 의견을 외부로
+    - color: amber
+      scene: 🏢 ❓ 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '회계법인은 코드표가 없으니 누군지 모르잖아요. 그래도 개인정보예요?'
+      - who: 🦊
+        side: right
+        text: '재판소는 받는 쪽이 *재식별할 합리적 수단*이 없으면 그쪽엔 아닐 수 있다고 봤어.'
+      caption: 상대적 접근
+    - color: red
+      sfx: 하지만!
+      scene: 🏦 🔑 📢
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 SRB도 신경 안 써도 되겠네요?'
+      - who: 🦊
+        side: right
+        text: '아니. 코드표를 가진 *보내는 쪽*에겐 여전히 개인정보야. 수령자를 미리 알렸어야 했지.'
+      caption: 보내는 쪽 의무는 그대로
+    - color: emerald
+      scene: 🇰🇷 📋 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '우리 실무에선 어떻게 받아들이면 돼요?'
+      - who: 🦊
+        side: right
+        text: '*누가 어떤 수단을 가졌는지*로 위험을 따지는 관점은 참고하되, 국내 법은 그대로 지켜야 해.'
+      caption: 판단은 맥락 기준, 국내 기준은 별도
+    note: 받는 쪽 기준으로는 개인정보가 아닐 수 있지만, 보내는 쪽 의무는 수집 시점 기준 — 원문은 EUR-Lex 확인
+
+  - file: p09-3-chat-intruder.png
+    kicker: 09-3 · 영국 ICO 지침
+    layout: chat
+    title: '"*동기 있는 침입자*"라면 찾아낼 수 있을까?'
+    subtitle: 영국식 재식별 위험 판단을 대화로 (가상의 대화)
+    chat_title: 💬 적정성 검토방
+    messages:
+    - name: 검토자 하늘
+      avatar: 🐣
+      text: '이 통계표, 전문 해커가 아니면 아무도 못 알아볼 것 같아요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '영국 ICO식으로 *동기 있는 침입자*를 떠올려 봐. 전문가는 아니지만 공개 정보로 누군가를 찾으려는 사람.'
+      side: right
+    - name: 검토자 하늘
+      avatar: 🐣
+      text: 'SNS랑 뉴스 기사만 있어도… "OO동 90대 남성 1명"은 찾을 수 있겠네요 😨'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그렇지. 식별 위험은 *맥락*에 따라 달라. 누가 어떤 정보와 수단을 가질 수 있는지 봐야 해.'
+      side: right
+    - name: 검토자 하늘
+      avatar: 🐣
+      text: '익명처리하는 과정은 신경 안 써도 되죠?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '아니, *익명처리 과정 자체도 개인정보 처리*야. 그 단계에서도 의무를 지켜야 해 👍'
+      side: right
+    note: ICO — 가명처리 데이터는 개인정보, 식별 위험은 맥락으로 판단, 익명처리 과정도 처리에 해당
+
+  - file: p09-4-comic-safeharbor.png
+    kicker: 09-4 · 미국 HIPAA 비식별 조치
+    layout: comic
+    columns: 2
+    title: '미국 병원의 두 갈래 길 — *Safe Harbor* vs *전문가 판단*'
+    subtitle: 같은 진료 데이터를 두 방법으로 비식별하기 (가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🇺🇸 🏥 🗂️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '미국 병원 데이터로 연구하려면 어떻게 비식별해요?'
+      - who: 🦊
+        side: right
+        text: 'HIPAA엔 길이 *두 가지*야. 45 CFR 164.514(b).'
+      caption: 비식별 방법은 둘
+    - color: teal
+      scene: ✂️ 📋 1️⃣8️⃣
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '첫째, *Safe Harbor*. 이름·주소·날짜 등 정해진 18개 식별자를 지워.'
+      - who: 🐣
+        side: right
+        text: '목록대로 하면 되니까 쉽지만, 날짜가 사라지면 아쉽겠네요.'
+      caption: 18개 식별자 삭제
+    - color: violet
+      scene: 🧑‍🔬 📈 📝
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '둘째, *전문가 판단*. 통계 전문가가 식별 위험이 "매우 작다"고 판단하고 근거를 남겨.'
+      - who: 🐣
+        side: right
+        text: '날짜 일부를 남길 수 있어서 유용성이 높군요!'
+      caption: Expert Determination
+    - color: emerald
+      sfx: 주의!
+      scene: 📄 ✍️ 🚫
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '데이터 이용 계약서만 쓰면 둘 다 안 해도 되죠?'
+      - who: 🦊
+        side: right
+        text: '아니, *계약이 두 방법을 대신하지 못해*. 기준을 충족해야 PHI에서 벗어나.'
+      caption: 계약 ≠ 비식별
+    note: Safe Harbor(18개 식별자 삭제) 또는 Expert Determination(전문가 판단) — 충족하면 PHI가 아님
+
+  - file: p09-5-chat-japan.png
+    kicker: 09-5 · 일본 가명가공정보
+    layout: chat
+    title: '일본은 *가명가공*과 *익명가공*이 따로 있어요'
+    subtitle: 일본 기업과 공동 연구를 준비하며 (가상의 대화)
+    chat_title: 💬 한일 공동연구방
+    messages:
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: '일본 파트너가 "가명가공정보라서 못 보내 준다"고 해요 🤔'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '맞아. 일본의 *가명가공정보*는 기업 내부 분석용이라 제3자 제공이 원칙적으로 금지야.'
+      side: right
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: '그럼 외부와 나누려면요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*익명가공정보*로 만들어야 해. 식별·복원이 안 되게 가공하고 공표 등 요건을 지켜야 하고.'
+      side: right
+    - name: 연구원 하늘
+      avatar: 🐣
+      text: '우리 가명정보는 제3자 제공이 되잖아요. 많이 다르네요!'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그래서 공동 연구는 *어느 나라 기준*을 따를지 먼저 정해야 해 👍'
+      side: right
+    note: 가명가공정보 = 내부 활용(2022.4. 시행) · 익명가공정보 = 제3자 제공(2015년 개정)
+
+  - file: p09-6-quest-world.png
+    kicker: 09-6 · 국가별 비교
+    layout: quest
+    columns: 3
+    start_label: 출국
+    goal_label: 귀국!
+    title: 가명처리 *세계 일주* — 나라마다 다른 활용 방식
+    subtitle: 공통 원칙은 "가명처리해도 보호 대상" (미국 HIPAA 비식별 정보 제외)
+    stages:
+    - icon: 🇰🇷
+      title: 한국
+      desc: '*목적을 법으로* 정함
+
+        결합전문기관 제도'
+      color: teal
+    - icon: 🇪🇺
+      title: EU
+      desc: '*위험 감소 수단*
+
+        EDPB 01/2025·SRB 판결'
+      color: indigo
+    - icon: 🇬🇧
+      title: 영국
+      desc: '*맥락*으로 위험 판단
+
+        ICO 최종 지침(2025.3.)'
+      color: violet
+    - icon: 🇺🇸
+      title: 미국 (의료)
+      desc: '*18개 목록* 또는
+
+        전문가 판단'
+      color: red
+    - icon: 🇯🇵
+      title: 일본
+      desc: '가명가공 = *내부 활용*
+
+        익명가공 = 제3자 제공'
+      color: amber
+    - icon: 🎒
+      title: 가져올 것
+      desc: '맥락 기반 판단
+
+        *키 관리*·PETs'
+      color: emerald
+      xp: 시사점
+    note: 우리 제도의 강점은 결합 제도 — 해외에서는 맥락 기반 위험 판단, 키 관리, PETs를 참고합니다
+
+  - file: p90-1-comic-family.png
+    kicker: 90-1 · 용어집
+    layout: comic
+    columns: 2
+    title: '개인정보 *삼 형제*를 소개합니다'
+    subtitle: 개인정보 · 가명정보 · 익명정보의 차이 (가상의 장면)
+    panels:
+    - color: red
+      scene: 🧑 🪪 📞
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '첫째 *개인정보*. 이름·연락처처럼 누군지 바로 알 수 있는 정보야.'
+      - who: 🐣
+        side: right
+        text: '쓰려면 동의 같은 처리 근거가 필요하죠.'
+      caption: 누군지 알 수 있음
+    - color: indigo
+      scene: 🎭 🔑 📦
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '둘째 *가명정보*. *추가정보*(대응표)가 있어야 누군지 알 수 있게 바꾼 정보.'
+      - who: 🐣
+        side: right
+        text: '통계·연구·기록보존이면 동의 없이 쓸 수 있고요!'
+      caption: 추가정보 없이는 모름
+    - color: teal
+      scene: 🌫️ 📊 🔓
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '셋째 *익명정보*. 다른 정보를 써도 더 이상 누군지 알 수 없는 정보.'
+      - who: 🐣
+        side: right
+        text: '그래서 개인정보 보호법이 적용되지 않는 거죠.'
+      caption: 누구도 알 수 없음
+    - color: emerald
+      sfx: 정리!
+      scene: 🔍 ⚖️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '우리 데이터가 셋 중 뭔지 어떻게 판단해요?'
+      - who: 🦊
+        side: right
+        text: '*누가 어떤 추가정보와 수단*을 가졌는지 봐. 아래 용어표에서 하나씩 짚어 보자!'
+      caption: 판단 기준은 식별 가능성
+    note: 개인정보(바로 식별) → 가명정보(추가정보 있어야 식별) → 익명정보(식별 불가, 법 미적용)
+
+  - file: p90-1-chat-models.png
+    kicker: 90-1 · 용어집
+    layout: chat
+    title: '*k-익명성·l-다양성·t-근접성*, 한 줄씩 정리'
+    subtitle: 헷갈리는 프라이버시 모델 용어를 대화로 (가상의 대화)
+    chat_title: 💬 용어 스터디방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 'k, l, t… 알파벳만 보면 머리가 하얘져요 😵'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*k-익명성*: 준식별자가 같은 사람이 최소 k명. "k명 속에 숨기"야.'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 'l-다양성은요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*l-다양성*: 그 그룹 안에 민감한 값이 l가지 이상. "숨은 사람들의 비밀을 섞기".'
+      side: right
+    - name: 신입 하늘
+      avatar: 🐣
+      text: '그럼 t-근접성이랑 차분 프라이버시는요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '*t-근접성*: 그룹 분포가 전체와 t 이내로 비슷하게. *차분 프라이버시*: 한 사람이 빠져도 결과가 ε 이상 안 바뀌게 잡음 추가!'
+      side: right
+    note: k = 숨기 · l = 섞기 · t = 전체와 닮기 · ε = 한 사람의 영향 한도 (자세히는 04-6·04-8)
