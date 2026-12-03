@@ -2632,3 +2632,113 @@ diagrams:
       - {who: 🐣, side: left, text: 'ε을 아주 작게 하면 제일 안전하겠네요!'}
       - {who: 🦊, side: right, text: '대신 숫자가 *쓸모없어질* 만큼 흔들려. 보호와 정확도의 균형을 정해야 해.'}
     note: ε 값의 기준은 법령에 정해져 있지 않습니다 — 목적·공개 범위에 맞춰 정하고 근거를 기록하세요
+
+  # ---------- 02-6 보건의료데이터 활용 가이드라인 전부개정 (2026.11.) ----------
+  - file: p02-6-comic-llm.png
+    kicker: 02-6 · 보건의료데이터 가이드라인 개정
+    layout: comic
+    columns: 2
+    title: '진료 메모를 *챗봇에* 넣어도 될까? — 4컷'
+    subtitle: 2026년 11월 개정 가이드라인의 LLM 활용 기준 (가상의 장면, 보도 기준)
+    panels:
+    - color: red
+      sfx: 잠깐!
+      scene: 🏥 💬 🤖
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '퇴원 요약을 쓰는데, 개인 구독한 챗봇에 진료 메모를 붙여 넣으면 금방이겠죠?'
+      - who: 🦊
+        side: right
+        text: '그건 *일반 구독형*이야. 개정 가이드라인은 의료데이터 입력을 허용하지 않아.'
+      caption: 해외 서버에 저장·학습될 수 있는 서비스
+    - color: indigo
+      scene: 🇰🇷 🖥️ 🔒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 어떤 LLM이면 돼요?'
+      - who: 🦊
+        side: right
+        text: '두 가지가 공통 원칙이야. 서버가 *국내*에 있고, 넣은 데이터가 *저장·학습*되지 않을 것.'
+      caption: LLM 공통 원칙
+    - color: violet
+      scene: 🏢 ☁️ 🏗️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '보안형 기업용은 조건부, 국내 *폐쇄형 클라우드*나 병원이 직접 구축·임차한 서버는 허용.'
+      - who: 🐣
+        side: right
+        text: '제품 이름이 아니라 서버 위치와 학습 여부를 보는 거군요.'
+      caption: 서비스 유형별 판단
+    - color: emerald
+      sfx: 체크!
+      scene: 📄 ✅ 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '계약서에 서버 위치랑 *학습 금지*를 적어 두고, 원문도 확인할게요.'
+      - who: 🦊
+        side: right
+        text: '좋아. 진료보조든 연구든 같은 기준이 적용돼.'
+      caption: 계약·원문으로 확인
+    note: 이 그림은 보도된 개정 내용을 바탕으로 한 가상 장면입니다 — 세부 조건은 보건복지부 누리집의 가이드라인 원문으로 확인하세요
+
+  - file: p02-6-llm-types.png
+    kicker: 02-6 · 보건의료데이터 가이드라인 개정
+    layout: cards
+    columns: 4
+    title: 의료데이터를 넣을 수 있는 *LLM 서비스 유형*
+    subtitle: 공통 원칙 — *서버는 국내*, 입력 데이터는 모델에 저장·학습 금지 (2026.11. 개정, 보도 기준)
+    cards:
+    - icon: ❌
+      title: 일반 구독형
+      desc: '해외 서버에 저장·학습될 수 있음
+
+        → *의료데이터 사용 불가*'
+      color: red
+    - icon: ⚠️
+      title: 보안형 기업용
+      desc: '국내 서버 + 저장·학습 차단
+
+        → *제한적 허용*'
+      color: amber
+    - icon: ✅
+      title: 클라우드 기반 폐쇄형
+      desc: '국내 서버 + 유출·학습 차단 조건
+
+        → *허용*'
+      color: teal
+    - icon: ✅
+      title: 의료기관 자체 구축형
+      desc: '국내에 직접 구축·임차해 운영
+
+        → *허용*'
+      color: indigo
+    note: 판단 기준은 제품 이름이 아니라 실제 서버 위치와 입력 데이터의 저장·학습 여부입니다
+
+  - file: p02-6-drb-levels.png
+    kicker: 02-6 · 보건의료데이터 가이드라인 개정
+    layout: cards
+    columns: 3
+    title: 위험도에 따라 *심의 방식*이 달라집니다
+    subtitle: 기관보건의료정보심의위원회(DRB) 심의 차등화 — *내부 활용인지 제3자 제공인지*, 통제된 환경인지로 판단 (보도 기준)
+    cards:
+    - icon: 🟢
+      title: 저위험
+      desc: '*담당자*가 심의'
+      color: emerald
+    - icon: 🟡
+      title: 중위험
+      desc: '담당자·심의위원 등
+
+        *2명 이상 신속심의*'
+      color: amber
+    - icon: 🔴
+      title: 고위험
+      desc: '*정규심의*
+
+        (위원 5명이면 3명 이상 참여)'
+      color: red
+    note: 정형 데이터는 가명처리 안전기준(삭제할 정보 목록)을 충족하면 DRB 심의를 면제할 수 있습니다
