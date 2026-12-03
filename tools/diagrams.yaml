@@ -10,11 +10,11 @@ diagrams:
     kicker: CHAPTER 01 · 가명정보 개요
     layout: spectrum
     title: 개인정보 · *가명정보* · 익명정보
-    subtitle: 특정 개인을 알아볼 수 있는 정도에 따라 세 가지로 나뉩니다
+    subtitle: 특정 개인을 *알아볼 수 있는 정도*에 따라 세 가지로 나뉩니다
     left_label: "◀ 개인을 알아보기 쉬움"
     right_label: "개인을 알아볼 수 없음 ▶"
     items:
-      - { icon: "🪪", title: 개인정보, desc: "이름·연락처 등으로\n특정 개인을 알아볼 수 있음\n\n→ 원칙적으로 동의 필요", color: red }
+      - { icon: "🪪", title: 개인정보, desc: "이름·연락처 등으로\n*특정 개인을 알아볼 수 있음*\n\n→ 원칙적으로 동의 필요", color: red }
       - { icon: "🎭", title: 가명정보, desc: "추가정보 없이는\n특정 개인을 알아볼 수 없음\n\n→ 통계·연구·공익적 기록보존에\n   동의 없이 활용 가능", color: amber }
       - { icon: "🌫️", title: 익명정보, desc: "다른 정보와 합쳐도\n개인을 알아볼 수 없음\n\n→ 개인정보 보호법\n   적용 대상 아님", color: emerald }
     note: "가명정보도 개인정보입니다 — 안전조치와 재식별 금지 의무가 따릅니다"
@@ -26,8 +26,8 @@ diagrams:
     title: 가명정보 *특례 조항* 한눈에 보기
     subtitle: 개인정보 보호법 제3장 제3절 「가명정보의 처리에 관한 특례」
     cards:
-      - { icon: "✅", title: 제28조의2 처리, desc: "통계작성·과학적 연구·\n공익적 기록보존 목적이면\n동의 없이 처리 가능", color: teal }
-      - { icon: "🔗", title: 제28조의3 결합, desc: "서로 다른 처리자 간 결합은\n지정된 결합전문기관이 수행", color: indigo }
+      - { icon: "✅", title: 제28조의2 처리, desc: "통계작성·과학적 연구·\n공익적 기록보존 목적이면\n*동의 없이* 처리 가능", color: teal }
+      - { icon: "🔗", title: 제28조의3 결합, desc: "서로 다른 처리자 간 결합은\n지정된 *결합전문기관이 수행*", color: indigo }
       - { icon: "🛡️", title: 제28조의4 안전조치, desc: "추가정보 분리 보관,\n처리 기록 작성·보관,\n처리 기간 설정", color: blue }
       - { icon: "🚫", title: 제28조의5 금지의무, desc: "특정 개인을 알아보기 위한\n처리 금지, 알아볼 수 있게\n되면 즉시 중지·회수·파기", color: red }
       - { icon: "📋", title: 제28조의7 적용범위, desc: "열람·정정·삭제 요구 등\n일부 조항 적용 제외", color: slate }
@@ -40,8 +40,8 @@ diagrams:
     title: 가명처리 *5단계* 절차
     subtitle: 「가명정보 처리 가이드라인」(개인정보보호위원회, 2024.2. 개정) 기준
     steps:
-      - { icon: "🎯", title: 사전 준비, desc: "처리 목적 설정\n필요한 항목 선정\n관련 서류 작성", color: blue }
-      - { icon: "🔍", title: 위험성 검토, desc: "데이터 자체의\n식별 위험 +\n처리 환경 위험", color: violet }
+      - { icon: "🎯", title: 사전 준비, desc: "*처리 목적 설정*\n필요한 항목 선정\n관련 서류 작성", color: blue }
+      - { icon: "🔍", title: 위험성 검토, desc: "데이터 자체의\n식별 위험 +\n*처리 환경 위험*", color: violet }
       - { icon: "🎭", title: 가명처리, desc: "항목별 기법 적용\n(삭제·범주화 등)\n결과 자체 검수", color: teal }
       - { icon: "🧑‍⚖️", title: 적정성 검토, desc: "외부 전문가 포함\n위원회가 목적·\n처리 결과 검토", color: amber }
       - { icon: "🔐", title: 안전한 관리, desc: "안전조치, 기록,\n재식별 모니터링,\n기간 경과 시 파기", color: emerald }
@@ -52,10 +52,10 @@ diagrams:
     layout: cards
     columns: 3
     title: 주요 *가명처리 기법*
-    subtitle: 예시 원본 → 처리 결과 (모두 가상의 데이터입니다)
+    subtitle: 예시 원본 → 처리 결과 (*모두 가상의 데이터*입니다)
     cards:
       - { icon: "✂️", title: 삭제·부분삭제, desc: "홍길동 → (삭제)\n서울시 강남구 역삼동 → 서울시", color: red }
-      - { icon: "📦", title: 범주화·라운딩, desc: "37세 → 30대\n연봉 4,270만 원 → 4,000만 원대", color: amber }
+      - { icon: "📦", title: 범주화·라운딩, desc: "37세 → *30대*\n연봉 4,270만 원 → 4,000만 원대", color: amber }
       - { icon: "▒", title: 마스킹, desc: "010-1234-5678 → 010-****-5678\nhong@mail.com → h***@mail.com", color: slate }
       - { icon: "🔑", title: 암호화·해시·토큰화, desc: "고객번호 A1029 →\n9f3c…(해시값) / TKN-5821", color: indigo }
       - { icon: "🎲", title: 잡음 추가·무작위화, desc: "키 172cm → 173cm (±2 범위)\n같은 집단의 값 순서 섞기", color: violet }
@@ -65,10 +65,10 @@ diagrams:
     kicker: CHAPTER 05 · 가명정보 결합
     layout: flow
     title: 서로 다른 기관의 *가명정보 결합*
-    subtitle: 결합은 직접 하지 않고 결합전문기관을 거칩니다
+    subtitle: 결합은 직접 하지 않고 *결합전문기관을 거칩니다*
     steps:
       - { icon: "🏢", title: 결합 신청, desc: "A기관·B기관이\n결합전문기관에\n결합 신청", color: blue }
-      - { icon: "🔑", title: 결합키 생성, desc: "각 기관이 결합키를\n만들어 결합키관리\n기관에 전달", color: indigo }
+      - { icon: "🔑", title: 결합키 생성, desc: "각 기관이 *결합키를*\n만들어 결합키관리\n기관에 전달", color: indigo }
       - { icon: "🔗", title: 결합, desc: "결합전문기관이\n결합키 기준으로\n데이터 결합", color: teal }
       - { icon: "🧑‍⚖️", title: 반출 심사, desc: "추가 가명처리 후\n반출심사위원회\n적정성 심사", color: amber }
       - { icon: "📤", title: 반출·활용, desc: "승인된 결합정보만\n기관 밖으로 반출\n(안전조치 유지)", color: emerald }
@@ -78,10 +78,10 @@ diagrams:
     kicker: CHAPTER 06 · 안전조치와 사후관리
     layout: stack
     title: 가명정보 *안전조치* 3겹
-    subtitle: 기술적·관리적·물리적 조치를 함께 적용합니다
+    subtitle: 기술적·관리적·물리적 조치를 *함께 적용*합니다
     layers:
-      - { icon: "💻", title: 기술적 조치, desc: "추가정보 분리 보관 · 접근권한 최소화 · 접속기록 보관 · 암호화", color: indigo }
-      - { icon: "📋", title: 관리적 조치, desc: "내부관리계획 · 처리 기록 작성·보관 · 담당자 교육 · 재식별 모니터링", color: teal }
+      - { icon: "💻", title: 기술적 조치, desc: "*추가정보 분리 보관* · 접근권한 최소화 · 접속기록 보관 · 암호화", color: indigo }
+      - { icon: "📋", title: 관리적 조치, desc: "내부관리계획 · *처리 기록 작성·보관* · 담당자 교육 · 재식별 모니터링", color: teal }
       - { icon: "🏛️", title: 물리적 조치, desc: "보관 장소 출입 통제 · 분석 전용 공간 · 저장매체 반출 관리", color: amber }
     note: "처리 기간이 끝나면 가명정보를 지체 없이 파기합니다"
 
@@ -92,19 +92,19 @@ diagrams:
     title: 분야별 *활용 사례* 유형
     subtitle: 어떤 목적에서 가명정보가 쓰이는지 유형별로 살펴봅니다
     cards:
-      - { icon: "🏥", title: 보건의료, desc: "진료·검사 데이터로\n질병 예측·신약 연구\n(과학적 연구)", color: teal }
-      - { icon: "💳", title: 금융, desc: "카드·대출 데이터로\n소비 트렌드 분석,\n신용평가 모형 개발", color: indigo }
+      - { icon: "🏥", title: 보건의료, desc: "진료·검사 데이터로\n*질병 예측·신약 연구*\n(과학적 연구)", color: teal }
+      - { icon: "💳", title: 금융, desc: "카드·대출 데이터로\n*소비 트렌드 분석*,\n신용평가 모형 개발", color: indigo }
       - { icon: "🏛️", title: 공공, desc: "교통·인구 데이터로\n정책 수립용 통계,\n공공서비스 개선", color: amber }
 
   - file: ch08-ai-era.png
     kicker: CHAPTER 08 · AI 시대의 가명정보
     layout: compare
     title: LLM에 데이터를 넣기 *전에*
-    subtitle: 생성형 AI에 개인정보를 그대로 넣지 말고 가명처리부터 합니다
+    subtitle: 생성형 AI에 개인정보를 그대로 넣지 말고 *가명처리부터* 합니다
     left:
       title: 그대로 입력
       items:
-        - "김민수(42세, 010-****) 상담 기록 원문"
+        - "김민수(42세, 010-****) *상담 기록 원문*"
         - "환자 이름이 들어간 진료 메모"
         - "고객번호·계좌번호가 있는 엑셀"
     right:
@@ -121,9 +121,9 @@ diagrams:
     columns: 3
     title: 참고자료 *활용법*
     cards:
-      - { icon: "📖", title: 용어집, desc: "가명처리·추가정보·\n결합키 등 핵심 용어", color: teal }
-      - { icon: "❓", title: 자주 묻는 질문, desc: "실무에서 자주 막히는\n질문과 답", color: indigo }
-      - { icon: "🔗", title: 참고 링크, desc: "법령 원문·가이드라인·\n공식 기관 사이트", color: amber }
+      - { icon: "📖", title: 용어집, desc: "가명처리·추가정보·\n결합키 등 *핵심 용어*", color: teal }
+      - { icon: "❓", title: 자주 묻는 질문, desc: "실무에서 *자주 막히는*\n질문과 답", color: indigo }
+      - { icon: "🔗", title: 참고 링크, desc: "*법령 원문*·가이드라인·\n공식 기관 사이트", color: amber }
 
   # ---------- 페이지 이미지 ----------
   - file: p01-3-purposes.png
@@ -131,10 +131,10 @@ diagrams:
     layout: cards
     columns: 3
     title: 동의 없이 가명정보를 쓸 수 있는 *세 가지 목적*
-    subtitle: 개인정보 보호법 제28조의2 제1항
+    subtitle: 개인정보 보호법 *제28조의2 제1항*
     cards:
-      - { icon: "📈", title: 통계작성, desc: "특정 집단의 경향과\n특성을 수치로 나타냄\n\n예) 지역·연령대별\n이용 현황 통계", color: blue }
-      - { icon: "🔬", title: 과학적 연구, desc: "기술 개발·실증,\n기초·응용 연구\n(민간 투자 연구 포함)\n\n예) 서비스 개선 연구", color: teal }
+      - { icon: "📈", title: 통계작성, desc: "특정 집단의 경향과\n특성을 *수치로 나타냄*\n\n예) 지역·연령대별\n이용 현황 통계", color: blue }
+      - { icon: "🔬", title: 과학적 연구, desc: "기술 개발·실증,\n기초·응용 연구\n(*민간 투자 연구 포함*)\n\n예) 서비스 개선 연구", color: teal }
       - { icon: "🗄️", title: 공익적 기록보존, desc: "공공의 이익을 위해\n지속적으로 보존할\n가치가 있는 기록\n\n예) 역사적 자료 보존", color: amber }
     note: "목적이 이 세 가지에 해당하는지 먼저 판단하고, 그 근거를 문서로 남기세요"
 
@@ -146,8 +146,8 @@ diagrams:
     title: 비정형 데이터는 *먼저 찾고, 그다음 가린다*
     subtitle: 2024년 개정 가이드라인은 비정형 데이터 가명처리 기준과 시나리오를 추가했습니다
     cards:
-      - { icon: "🖼️", title: 이미지, desc: "얼굴·번호판·명찰\n탐지 → 블러·모자이크·\n삭제", color: teal }
-      - { icon: "🎞️", title: 영상, desc: "프레임마다 탐지·추적\n→ 마스킹\n음성 트랙도 함께", color: indigo }
+      - { icon: "🖼️", title: 이미지, desc: "*얼굴·번호판·명찰*\n탐지 → 블러·모자이크·\n삭제", color: teal }
+      - { icon: "🎞️", title: 영상, desc: "프레임마다 탐지·추적\n→ 마스킹\n*음성 트랙도 함께*", color: indigo }
       - { icon: "🎙️", title: 음성, desc: "목소리 변조\n+ 받아쓰기 후\n이름·번호 제거", color: violet }
       - { icon: "📝", title: 텍스트, desc: "개체명 인식으로\n이름·연락처·주소 탐지\n→ 대체·삭제", color: amber }
     note: "자동 탐지는 놓치는 경우가 있으므로 표본을 사람이 검수하고 결과를 기록합니다"
@@ -158,9 +158,9 @@ diagrams:
     columns: 3
     title: 데이터를 *보여 주지 않고* 활용하는 기술 (PETs)
     cards:
-      - { icon: "🧬", title: 합성데이터, desc: "원본의 통계적 특성을\n닮은 가짜 데이터 생성", color: teal }
-      - { icon: "🎲", title: 차분 프라이버시, desc: "결과에 수학적으로\n설계된 잡음을 더함", color: indigo }
-      - { icon: "🔐", title: 동형암호, desc: "암호화한 채로\n계산하고 결과만 복호화", color: violet }
+      - { icon: "🧬", title: 합성데이터, desc: "원본의 통계적 특성을\n*닮은 가짜 데이터* 생성", color: teal }
+      - { icon: "🎲", title: 차분 프라이버시, desc: "결과에 수학적으로\n*설계된 잡음*을 더함", color: indigo }
+      - { icon: "🔐", title: 동형암호, desc: "*암호화한 채로*\n계산하고 결과만 복호화", color: violet }
       - { icon: "🌐", title: 연합학습, desc: "데이터는 그대로 두고\n모델만 오가며 학습", color: blue }
       - { icon: "🤝", title: 안전한 다자간 계산, desc: "여러 기관이 원본을\n공개하지 않고 공동 계산", color: amber }
       - { icon: "🏛️", title: 신뢰 실행 환경·분석 공간, desc: "통제된 공간에서만\n분석하고 결과만 반출", color: emerald }
@@ -172,8 +172,8 @@ diagrams:
     title: 가명정보 *결합 선도사례*로 보는 활용
     subtitle: 개인정보보호위원회가 추진한 결합 시범·선도사례 (보도자료 기준 요약)
     cards:
-      - { icon: "🎗️", title: 암 치료 효과 분석, desc: "국립암센터: 암종별 치료내역\n+ 생존·사망원인 정보\n(1기, 2021)", color: teal }
-      - { icon: "📵", title: 스팸 실태 연구, desc: "한국인터넷진흥원: 스팸 신고\n+ 통신사 가입정보(연령·성별)\n(1기, 2021)", color: indigo }
+      - { icon: "🎗️", title: 암 치료 효과 분석, desc: "국립암센터: 암종별 치료내역\n+ *생존·사망원인 정보*\n(1기, 2021)", color: teal }
+      - { icon: "📵", title: 스팸 실태 연구, desc: "한국인터넷진흥원: 스팸 신고\n+ *통신사 가입정보*(연령·성별)\n(1기, 2021)", color: indigo }
       - { icon: "🔌", title: 충전 인프라 입지, desc: "친환경차 충전 수요 예측과\n최적 입지 선정\n(2기, 2022)", color: emerald }
       - { icon: "🏥", title: 의료이용 형평성, desc: "생애주기별 의료이용 실태와\n형평성 비교\n(2기, 2022)", color: violet }
       - { icon: "♿", title: 장애인 복지 효과, desc: "장애인 복지정책의\n효과 분석\n(2기, 2022)", color: amber }
@@ -183,10 +183,10 @@ diagrams:
     kicker: 05-5 · 금융 분야 결합
     layout: flow
     title: 금융 분야는 *데이터전문기관*을 거칩니다
-    subtitle: 신용정보법에 따라 금융위원회가 지정한 데이터전문기관이 결합을 수행합니다
+    subtitle: 신용정보법에 따라 *금융위원회가 지정한* 데이터전문기관이 결합을 수행합니다
     steps:
       - { icon: "🏦", title: 결합 신청, desc: "금융회사·이용기관이\n데이터전문기관에\n결합 신청", color: blue }
-      - { icon: "🔗", title: 결합, desc: "데이터전문기관이\n가명정보 결합", color: indigo }
+      - { icon: "🔗", title: 결합, desc: "데이터전문기관이\n*가명정보 결합*", color: indigo }
       - { icon: "🧮", title: 처리·평가, desc: "추가 가명·익명처리와\n적정성 평가", color: violet }
       - { icon: "📤", title: 전달, desc: "결합키 삭제·대체 후\n신청 기관에 전달", color: teal }
       - { icon: "📒", title: 기록·보고, desc: "결합 관련 기록 관리\n(연 1회 금융위 보고)", color: amber }
@@ -196,9 +196,9 @@ diagrams:
     layout: stack
     title: 가명정보 활용을 *늘리는 5가지 전략*
     layers:
-      - { icon: "🎯", title: 질문부터, desc: "\"무엇을 알고 싶은가\"를 먼저 정하고 필요한 항목만 요청", color: teal }
-      - { icon: "🧰", title: 지원 제도 활용, desc: "선도사례 공모, 가명정보 지원 플랫폼, 결합전문기관 컨설팅", color: indigo }
-      - { icon: "🧪", title: 작게 시험, desc: "표본·합성데이터로 분석 가능성을 먼저 확인", color: violet }
+      - { icon: "🎯", title: 질문부터, desc: "\"무엇을 알고 싶은가\"를 먼저 정하고 *필요한 항목만 요청*", color: teal }
+      - { icon: "🧰", title: 지원 제도 활용, desc: "선도사례 공모, *가명정보 지원 플랫폼*, 결합전문기관 컨설팅", color: indigo }
+      - { icon: "🧪", title: 작게 시험, desc: "표본·합성데이터로 *분석 가능성을 먼저 확인*", color: violet }
       - { icon: "📋", title: 기록과 재사용, desc: "가명처리 내역·적정성 검토 결과를 템플릿으로 재사용", color: amber }
       - { icon: "🤝", title: 신뢰 확보, desc: "목적·성과를 공개해 정보주체와 사회의 신뢰를 쌓기", color: emerald }
 
@@ -207,9 +207,9 @@ diagrams:
     layout: cards
     columns: 4
     title: 나라마다 *다른 이름, 같은 고민*
-    subtitle: 식별 가능성을 낮추면서 데이터를 활용하는 방법
+    subtitle: 식별 가능성을 낮추면서 *데이터를 활용하는 방법*
     cards:
-      - { icon: "🇪🇺", title: EU, desc: "GDPR 가명처리\n(Pseudonymisation)\nEDPB 지침 01/2025", color: indigo }
+      - { icon: "🇪🇺", title: EU, desc: "GDPR 가명처리\n(Pseudonymisation)\n*EDPB 지침 01/2025*", color: indigo }
       - { icon: "🇬🇧", title: 영국, desc: "UK GDPR\nICO 익명처리·\n가명처리 지침(2025)", color: blue }
       - { icon: "🇺🇸", title: 미국, desc: "HIPAA 비식별\nSafe Harbor ·\n전문가 판단", color: teal }
       - { icon: "🇯🇵", title: 일본, desc: "개인정보보호법\n가명가공정보\n(2022 시행)", color: amber }
@@ -219,10 +219,10 @@ diagrams:
     kicker: 09-1 · EDPB 가명처리 지침
     layout: flow
     title: EDPB 지침의 핵심 개념 *가명처리 영역*
-    subtitle: 누구로부터 재식별을 막아야 하는지 먼저 정합니다 (Pseudonymisation domain)
+    subtitle: '*누구로부터 재식별을 막아야 하는지* 먼저 정합니다 (Pseudonymisation domain)'
     steps:
       - { icon: "🗺️", title: 영역 정하기, desc: "가명정보를 받는 사람·\n시스템의 범위 정의", color: indigo }
-      - { icon: "🔑", title: 변환 방법, desc: "키 기반 해시(HMAC) 등\n되돌리기 어려운 방식", color: violet }
+      - { icon: "🔑", title: 변환 방법, desc: "키 기반 해시(HMAC) 등\n*되돌리기 어려운 방식*", color: violet }
       - { icon: "🗄️", title: 추가정보 분리, desc: "키·대응표는 영역 밖에\n분리 보관", color: teal }
       - { icon: "🛡️", title: 함께 쓰는 조치, desc: "접근 통제 등 다른\n안전조치와 함께 평가", color: amber }
 
@@ -233,7 +233,7 @@ diagrams:
     kind: bar
     height: 410
     title: k가 커질수록 *재식별 위험 상한*은 줄어듭니다
-    subtitle: 'k-익명성: 같은 속성 조합을 가진 사람이 최소 k명 → 한 사람으로 특정될 확률은 최대 1/k'
+    subtitle: 'k-익명성: 같은 속성 조합을 가진 사람이 *최소 k명* → 한 사람으로 특정될 확률은 최대 1/k'
     categories:
     - k=1
     - k=2
@@ -273,7 +273,7 @@ diagrams:
     - 0
     - 10
     quadrants:
-    - 효율적 (먼저 검토)
+    - '*효율적 (먼저 검토)*'
     - 강한 보호 (손실 큼)
     - 가벼운 처리
     - 비효율 (피하기)
@@ -401,16 +401,16 @@ diagrams:
         반출·분석'
       - 승인
     curveness: 0.08
-    note: 결합키와 가명정보가 서로 다른 길로 전달되는 것이 핵심 — 누구도 혼자 원래 사람을 알 수 없게 합니다
+    note: 결합키와 가명정보가 *서로 다른 길로 전달*되는 것이 핵심 — 누구도 혼자 원래 사람을 알 수 없게 합니다
   - file: p09-law-timeline.png
     kicker: CHAPTER 09 · 해외 제도
     layout: timeline
     title: 가명정보 관련 *국내외 제도* 연표
-    subtitle: 시행·채택일 기준 주요 변화
+    subtitle: '*시행·채택일 기준* 주요 변화'
     events:
     - date: '2018.5'
       title: EU GDPR 시행
-      desc: 가명화 개념 명시
+      desc: '*가명화 개념 명시*'
       color: indigo
     - date: '2020.8'
       title: 데이터 3법 시행
@@ -483,7 +483,7 @@ diagrams:
     - - 그대로 유지
       - 가명정보 데이터셋
       - 3
-    note: 분석에 필요한 항목은 살리고, 식별에만 쓰이는 항목은 지우거나 바꿉니다 — 처리 후 03-4 적정성 검토
+    note: '*분석에 필요한 항목은 살리고*, 식별에만 쓰이는 항목은 지우거나 바꿉니다 — 처리 후 03-4 적정성 검토'
   - file: p01-3-purpose-cards.png
     kicker: 01-3 · 가명정보 활용 목적
     layout: chart
@@ -491,7 +491,7 @@ diagrams:
     height: 440
     max: 5
     title: 세 가지 *활용 목적* 비교
-    subtitle: 동의 없이 가명정보를 쓸 수 있는 목적 — 특성은 이 책의 설명용 평가
+    subtitle: '*동의 없이 가명정보를 쓸 수 있는 목적* — 특성은 이 책의 설명용 평가'
     indicators:
     - 활용 범위 넓음
     - 공익성 요구
@@ -530,11 +530,11 @@ diagrams:
     kicker: 02-2 · 가명정보 처리 가이드라인
     layout: timeline
     title: 가명정보 처리 가이드라인 *개정 연표*
-    subtitle: 2020년 첫 발간 이후 네 번째 큰 변화 — 2026년 위험도 기반 체계로 전면 개정
+    subtitle: 2020년 첫 발간 이후 네 번째 큰 변화 — 2026년 *위험도 기반 체계*로 전면 개정
     events:
     - date: '2020'
       title: 첫 발간
-      desc: 데이터 3법 시행 이후
+      desc: '*데이터 3법 시행 이후*'
       color: slate
     - date: '2022.4'
       title: 개정
@@ -563,7 +563,7 @@ diagrams:
     cards:
     - icon: 🧭
       title: 지원 플랫폼·지원센터
-      desc: '컨설팅·적정성 검토
+      desc: '*컨설팅·적정성 검토*
 
         처리 공간·도구 (무료)'
       color: teal
@@ -574,7 +574,7 @@ diagrams:
       title: 결합전문기관
       desc: '다른 기관 데이터와
 
-        안전하게 결합·반출'
+        *안전하게 결합·반출*'
       color: indigo
       ex: '카드사 + 통신사
 
@@ -616,15 +616,15 @@ diagrams:
     kicker: 07-5 · 가명정보로 연구하는 방법
     layout: stack
     title: 가명정보로 연구하는 *7단계*
-    subtitle: 각 단계에서 남긴 기록이 곧 적법성의 근거가 됩니다
+    subtitle: 각 단계에서 남긴 기록이 곧 *적법성의 근거*가 됩니다
     layers:
     - icon: 🎯
       title: ① 목적 명확화
-      desc: 통계·연구·기록보존 중 무엇인지, 필요한 항목만
+      desc: 통계·연구·기록보존 중 무엇인지, *필요한 항목만*
       color: teal
     - icon: ⚖️
       title: ② 위험도 판단
-      desc: 누가 · 어떤 환경에서 → 저·중·고 위험도
+      desc: 누가 · 어떤 환경에서 → *저·중·고 위험도*
       color: indigo
     - icon: 🧩
       title: ③ 가명처리 설계
@@ -664,7 +664,7 @@ diagrams:
         text: 우리 결제 데이터랑 너희 이동 데이터를 합치면 상권 분석이 되겠는데?
       - who: 👩‍💼
         side: right
-        text: 좋아! 근데 고객 이름은 절대 넘기면 안 돼.
+        text: 좋아! 근데 *고객 이름은 절대 넘기면 안 돼*.
       caption: 서로 다른 기관이 데이터를 합치고 싶을 때
     - color: indigo
       sfx: 찰칵!
@@ -675,7 +675,7 @@ diagrams:
         text: 결합키만 만들어서 결합키관리기관(KISA)에 보낼게.
       - who: 🤖
         side: right
-        text: 결합키는 내가 짝만 맞춰 줄게요. 데이터는 안 봐요!
+        text: 결합키는 내가 짝만 맞춰 줄게요. *데이터는 안 봐요!*
       caption: 열쇠(결합키)는 이쪽 길로
     - color: violet
       scene: 📦 ➡️ 🏢
@@ -706,13 +706,13 @@ diagrams:
     start_label: START
     goal_label: GOAL!
     title: 가명정보 연구, *레벨업* 지도
-    subtitle: 단계를 하나씩 깨면 안전한 연구 결과를 얻습니다
+    subtitle: 단계를 하나씩 깨면 *안전한 연구 결과*를 얻습니다
     stages:
     - icon: 🎯
       title: 목적 정하기
       desc: '통계? 연구? 기록?
 
-        필요한 항목만'
+        *필요한 항목만*'
       color: teal
     - icon: ⚖️
       title: 위험도 판단
@@ -802,7 +802,7 @@ diagrams:
         text: 고객 데이터로 분석하고 싶은데, 개인정보라서 손도 못 대겠어요.
       - who: 🦊
         side: right
-        text: 버리지 말고, 가명처리를 해 봐.
+        text: 버리지 말고, *가명처리를 해 봐*.
       caption: 01장 · 개인정보·가명정보·익명정보의 차이
     - color: indigo
       scene: ⚖️ 📊 🔬
@@ -812,7 +812,7 @@ diagrams:
         text: 가명정보는 통계 작성·과학적 연구·공익적 기록보존에 동의 없이 쓸 수 있어. (개인정보 보호법 제28조의2)
       - who: 🐣
         side: right
-        text: 그 대신 재식별은 절대 금지군요!
+        text: 그 대신 *재식별은 절대 금지*군요!
       caption: 02장 · 법령과 가이드라인
     - color: teal
       scene: 🪪 ➡️ 🎭
@@ -854,7 +854,7 @@ diagrams:
         text: 이탈 분석용 데이터 받았어요! 이름, 휴대폰, 주소, 메모까지 다 있어요.
       - who: 🦊
         side: right
-        text: 이탈 분석에 이름이랑 휴대폰이 필요해?
+        text: 이탈 분석에 *이름이랑 휴대폰이 필요해?*
       caption: 첫 질문 — 목적에 꼭 필요한가?
     - color: red
       sfx: 싹둑!
@@ -865,7 +865,7 @@ diagrams:
         text: 아니요… 이름·휴대폰 열은 통째로 지울게요. 주소는 구까지만 남기고요.
       - who: 🦊
         side: right
-        text: 그게 항목 삭제랑 부분 삭제야.
+        text: 그게 *항목 삭제랑 부분 삭제*야.
       caption: 필요 없는 식별자는 처음부터 지우기
     - color: amber
       sfx: 숨은 범인
@@ -936,7 +936,7 @@ diagrams:
         text: 상담 화면엔 010-****-6789로 가려서 보여 줘요. 안전하죠?
       - who: 🦊
         side: right
-        text: 화면에 일부만 보여 줄 땐 마스킹이 딱이지.
+        text: 화면에 일부만 보여 줄 땐 *마스킹이 딱이지*.
       caption: 화면 표시엔 마스킹
     - color: red
       sfx: 어라?
@@ -947,7 +947,7 @@ diagrams:
         text: 근데 배송 시스템은 010-2345-****처럼 뒤를 가리던데?
       - who: 🐣
         side: right
-        text: 두 자료를 겹치면… 전체 번호가 보여요!
+        text: 두 자료를 겹치면… *전체 번호가 보여요!*
       caption: 가리는 위치가 제각각이면 복원 위험
     - color: amber
       scene: 📏 🏢 📐
@@ -1014,10 +1014,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 진료비에 ±5,000원 잡음을 넣고 만 원 단위로 반올림했어요.
+        text: 진료비에 *±5,000원 잡음*을 넣고 만 원 단위로 반올림했어요.
       - who: 🦊
         side: right
-        text: 개인 금액은 흐려지지만 그룹 평균은 거의 그대로지.
+        text: 개인 금액은 흐려지지만 *그룹 평균은 거의 그대로*지.
       caption: 개별 값은 흐리게, 전체 경향은 유지
     - color: red
       sfx: 엉망!
@@ -1072,7 +1072,7 @@ diagrams:
         text: '고객 명단에서 이름을 다 지웠어요! 이제 익명정보죠?'
       - who: 🦊
         side: right
-        text: '휴대폰 번호는 남아 있는데? 그럼 아직 개인정보야.'
+        text: '휴대폰 번호는 남아 있는데? 그럼 *아직 개인정보야*.'
       caption: 이름만 지우면 끝?
     - color: amber
       scene: 🎭 🗝️ 🗄️
@@ -1082,7 +1082,7 @@ diagrams:
         text: '번호를 임의 코드로 바꾸고, 코드↔번호 대응표를 따로 보관하면 가명정보.'
       - who: 🐣
         side: right
-        text: '대응표가 열쇠군요. 열쇠가 있으면 다시 알아볼 수 있고요.'
+        text: '*대응표가 열쇠*군요. 열쇠가 있으면 다시 알아볼 수 있고요.'
       caption: 가명정보 = 열쇠가 따로 있는 가면
     - color: indigo
       scene: 🏘️ 🩺 🔍
@@ -1153,7 +1153,7 @@ diagrams:
         text: '연령대별 구매 패턴 통계를 만들려고요. 고객 동의를 다시 받아야 하나요?'
       - who: 🦊
         side: right
-        text: '통계작성 목적의 가명정보라면 동의 없이 처리할 수 있어.'
+        text: '통계작성 목적의 가명정보라면 *동의 없이 처리할 수 있어*.'
       caption: 제28조의2 · 목적이 맞으면 동의 없이
     - color: amber
       scene: 🏢 🤝 🏛️
@@ -1164,7 +1164,7 @@ diagrams:
         text: '협력사 데이터랑 합치면 더 좋을 것 같은데, 파일 받아서 합칠까요?'
       - who: 🦊
         side: right
-        text: '직접 합치면 안 돼. 서로 다른 회사의 가명정보 결합은 결합전문기관을 통해야 해.'
+        text: '*직접 합치면 안 돼*. 서로 다른 회사의 가명정보 결합은 결합전문기관을 통해야 해.'
       caption: 제28조의3 · 결합은 전문기관에서
     - color: teal
       scene: 🗝️ 🔒 📒
@@ -1234,14 +1234,14 @@ diagrams:
         text: '개발팀이 테스트용 고객 데이터를 달래요. 진짜 데이터를 줘도 될까요?'
       - who: 🦊
         side: right
-        text: '원본을 닮은 합성데이터로 충분할 수 있어. 대신 안전성·유용성 검증은 꼭!'
+        text: '원본을 닮은 *합성데이터로 충분할 수 있어*. 대신 안전성·유용성 검증은 꼭!'
       caption: 합성데이터 · 진짜를 닮은 가짜
     - color: amber
       scene: 📊 🎲 📢
       bubbles:
       - who: 🐣
         side: left
-        text: '앱 이용 통계를 공개 보고서에 싣고 싶어요.'
+        text: '앱 이용 통계를 *공개 보고서*에 싣고 싶어요.'
       - who: 🦊
         side: right
         text: '한 사람이 있든 없든 결과가 거의 같도록 잡음을 넣는 방법이 있어.'
@@ -1283,7 +1283,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '매장 방문객 사진으로 동선 분석을 하려는데, 얼굴만 가리면 되죠?'
+        text: '매장 방문객 사진으로 동선 분석을 하려는데, *얼굴만 가리면 되죠*?'
       - who: 🦊
         side: right
         text: '명찰, 차량 번호판, 벽에 붙은 이름표도 봐. 사진 파일 속 촬영 위치 정보도!'
@@ -1293,7 +1293,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '상담 녹음은 목소리 자체가 단서네요.'
+        text: '상담 녹음은 *목소리 자체가 단서*네요.'
       - who: 🦊
         side: right
         text: '음성은 변조하거나 받아쓰기 후 원본을 지우고, 글 속 이름·번호를 대체해.'
@@ -1367,7 +1367,7 @@ diagrams:
         text: '카드사랑 보험사 데이터를 합치려는데, 일반 결합전문기관에 가면 되나요?'
       - who: 🦊
         side: right
-        text: '금융회사 신용정보는 신용정보법에 따라 금융위원회가 지정한 데이터전문기관을 거쳐.'
+        text: '금융회사 신용정보는 *신용정보법에 따라* 금융위원회가 지정한 데이터전문기관을 거쳐.'
       caption: 금융은 신용정보법 절차
     - color: amber
       scene: 🥄 📊 🔍
@@ -1378,7 +1378,7 @@ diagrams:
         text: '본 결합은 시간도 비용도 많이 든다던데요.'
       - who: 🦊
         side: right
-        text: '표본으로 먼저 결합해서 결합률이랑 분석 가능성을 확인해 봐.'
+        text: '*표본으로 먼저 결합*해서 결합률이랑 분석 가능성을 확인해 봐.'
       caption: 샘플링 결합으로 먼저 확인
     - color: teal
       scene: 🔑 ✂️ 🔄
@@ -1446,7 +1446,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '가명정보에 "60대·의사·134 지역"이 한 명뿐이에요. 누군지 찾아볼까요?'
+        text: '가명정보에 "60대·의사·134 지역"이 한 명뿐이에요. *누군지 찾아볼*까요?'
       - who: 🦊
         side: right
         text: '그 순간 특정 개인을 알아보려는 처리가 돼. 재식별 금지 위반이야.'
@@ -1459,7 +1459,7 @@ diagrams:
         text: '공개할 통계표에 "이 지역 희귀질환 환자 1명"이 그대로 있어요.'
       - who: 🦊
         side: right
-        text: '공표 전에 작은 칸은 숨기거나 합쳐. 그대로 두면 특정인 노출 위험이야.'
+        text: '공표 전에 *작은 칸은 숨기거나 합쳐*. 그대로 두면 특정인 노출 위험이야.'
       caption: 통계표의 작은 칸
     - color: indigo
       scene: 🚨 ✋ 🗑️
@@ -2613,3 +2613,22 @@ diagrams:
       - {who: 🐣, side: left, text: 'k만 크게 하면 무조건 안전한 거죠?'}
       - {who: 🦊, side: right, text: '아니, 그룹 병명이 다 같으면 드러나. 그래서 *l-다양성*도 같이 봐!'}
     note: 1/k는 '최대' 위험 — 그룹 안의 민감한 값이 모두 같으면 k와 상관없이 드러납니다 (l-다양성)
+
+  - file: p04-8-formula-dp.png
+    kicker: 04-8 · PETs
+    layout: formula
+    title: '공식 카드: *ε*이 작을수록 잡음은 커진다'
+    subtitle: 차분 프라이버시의 라플라스 잡음 크기 (가상 데이터, code/04_dp_laplace.py 실행 결과)
+    say: '한 사람이 결과를 바꿀 수 있는 최대 폭(민감도)을 *보호 수준 ε*으로 나눈 만큼 잡음을 섞습니다.'
+    formula: 'b = \frac{\Delta f}{\varepsilon}'
+    labels:
+      - {sym: 'b', name: '잡음의 크기', color: indigo}
+      - {sym: '\Delta f', name: '민감도 (개수면 1)', color: teal}
+      - {sym: '\varepsilon', name: '*보호 수준* (작을수록 강함)', color: red}
+    numbers: ['\varepsilon = 1 \rightarrow b = 1', '\varepsilon = 0.1 \rightarrow b = 10']
+    result: '실제 2명인 개수에 평균 오차가 *약 1명* (ε=1) → 약 9.9명 (ε=0.1)'
+    code: {line: 'b = SENSITIVITY / eps', path: 'code/04_dp_laplace.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: 'ε을 아주 작게 하면 제일 안전하겠네요!'}
+      - {who: 🦊, side: right, text: '대신 숫자가 *쓸모없어질* 만큼 흔들려. 보호와 정확도의 균형을 정해야 해.'}
+    note: ε 값의 기준은 법령에 정해져 있지 않습니다 — 목적·공개 범위에 맞춰 정하고 근거를 기록하세요
