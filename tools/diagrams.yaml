@@ -2930,3 +2930,158 @@ diagrams:
         → *성과·효과* 분석'
       color: pink
     note: 보건의료·금융은 07-1·07-2, 공공 결합 과제는 07-3에서 자세히 다룹니다
+
+  # ---------- 07-2 금융 결합 사례 / 07-8 복지 분야 사례 ----------
+  - file: p07-2-fsc-cases.png
+    kicker: 07-2 · 금융 분야 사례
+    layout: cards
+    columns: 3
+    title: 데이터전문기관으로 결합한 *금융 사례*
+    subtitle: 금융위원회가 소개한 결합·활용 사례 (2021.5. 보도자료 기준)
+    cards:
+    - icon: 🛒
+      title: 온라인 소상공인 대출
+      desc: '온라인 사업자 정보
+
+        + CB사 대출·상환 정보
+
+        → *대출심사모형·상품*'
+      color: indigo
+    - icon: 🎓
+      title: 청년층 신용평가
+      desc: '핀테크 결제·행동 정보
+
+        + 은행 여·수신 정보
+
+        → *금융이력 부족자* 평가'
+      color: teal
+    - icon: 🚚
+      title: 화물차 운전자 신용평가
+      desc: '화물차 운행량·안전운행
+
+        + CB사 운전자 신용정보
+
+        → *안전 운전자* 맞춤 모델'
+      color: amber
+    - icon: 🗺️
+      title: 상권분석 고도화
+      desc: '카드 결제 정보
+
+        + VAN 구매 품목
+
+        → *상권분석 서비스*'
+      color: emerald
+    - icon: 📈
+      title: 맞춤형 금융서비스
+      desc: '금융투자 정보
+
+        + 카드사 결제 정보
+
+        → *맞춤형 서비스* 개발'
+      color: violet
+    - icon: 🤝
+      title: 금융지원정책 효과
+      desc: '신용집중기관 대출 정보
+
+        + CB사 신용평점
+
+        → *햇살론15* 등 정책 수립'
+      color: red
+    note: 2021년 5월 25일까지 111개 데이터가 결합에 쓰여 41건의 결합 데이터가 만들어졌습니다
+
+  - file: p07-8-comic-welfare.png
+    kicker: 07-8 · 복지 분야 사례
+    layout: comic
+    columns: 2
+    title: 복지 정책, *데이터로 사각지대*를 찾다 — 4컷
+    subtitle: 복지 분야 가명정보 활용 사례 (보도 기준, 대화는 가상의 장면)
+    panels:
+    - color: indigo
+      scene: 👴 💰 📊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 어르신들이 연금을 얼마나 받는지 어떻게 알아요?
+      - who: 🦊
+        side: right
+        text: '소득·세대·개인연금 정보를 합쳤대. *340만 명*, 18개 기관 데이터를 결합한 연구야.'
+      caption: 노후소득보장 종합연구 (결합 1기)
+    - color: emerald
+      scene: 👶 💼 🧩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 육아휴직이랑 보육수당을 같이 받으면 효과가 더 클까요?
+      - who: 🦊
+        side: right
+        text: '고용보험과 사회보장 자료를 결합해 *정책 조합*을 분석했어. 2024년 대상 사례야.'
+      caption: 양육지원 고용-복지 정책 조합
+    - color: teal
+      sfx: 2주!
+      scene: 🧓 🏠 🩺
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 돌봄 서비스를 받은 어르신이 더 건강해졌는지도 볼 수 있어요?
+      - who: 🦊
+        side: right
+        text: '건강보험과 사회보장 가명정보를 결합했는데, 지원센터 도움으로 *약 2주* 만에 끝났대.'
+      caption: 노인맞춤돌봄서비스 효과 연구
+    - color: amber
+      scene: 🚌 🏥 📍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 찾아가는 의료버스가 정말 필요한 분께 닿고 있을까요?
+      - who: 🦊
+        side: right
+        text: '이용자 건강 정보와 *수급 정보*를 가명 결합해 정책 도달을 진단했어. 2026년 최우수상이야.'
+      caption: 부산시 의료버스 커버리지 진단
+    note: 사례 내용은 보도·발표 자료를 정리한 것이며, 대화와 장면은 이해를 돕기 위한 가상 연출입니다
+
+  - file: p07-8-welfare-lifecycle.png
+    kicker: 07-8 · 복지 분야 사례
+    layout: cards
+    columns: 3
+    title: 생애주기로 보는 *복지 가명정보* 사례
+    subtitle: 누구의 삶을 위한 분석인지로 나누면 *우리 과제*의 자리가 보입니다
+    cards:
+    - icon: 🧒
+      title: 아동
+      desc: '아동복지 서비스와
+
+        사회보장 서비스의 *관계* 분석
+
+        (아동권리보장원)'
+      color: pink
+    - icon: 👶
+      title: 양육·출산
+      desc: '고용-복지 *정책 조합*
+
+        공공임대주택과 출산율'
+      color: emerald
+    - icon: 💼
+      title: 근로·고용
+      desc: '고용보험 데이터 제공 확대
+
+        제공 기간 *6개월 → 약 1개월*'
+      color: indigo
+    - icon: ♿
+      title: 장애
+      desc: '복지 서비스 수혜 여부별
+
+        이후 삶 비교 → *정책 효과*'
+      color: violet
+    - icon: 👵
+      title: 노년
+      desc: '*노후소득*·돌봄·간병 고위험군
+
+        시니어 고립 위험 탐지'
+      color: amber
+    - icon: 🫂
+      title: 취약계층
+      desc: '외국인 *잠재 수급자* 추정
+
+        의료버스 정책 도달 진단'
+      color: teal
+    note: 각 사례의 기관·데이터·출처는 본문 표에 정리했습니다
