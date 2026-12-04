@@ -35,6 +35,8 @@
   - [07-3. 공공 분야 사례](pages/07-3-public.md)
   - [07-4. 사례에서 배우는 활용 증진 전략](pages/07-4-lessons.md)
   - [07-5. 가명정보로 연구하는 방법](pages/07-5-research-methods.md)
+  - [07-6. 가명정보 활용 경진대회 수상 사례 (2023~2025)](pages/07-6-contest.md)
+  - [07-7. 분야별 활용 사례 모음 (관광·물류·에너지·주거 등)](pages/07-7-sector-cases.md)
 - [09. 해외 제도와 사례](pages/09-global.md)
   - [09-1. EU GDPR과 EDPB 가명처리 지침(01/2025)](pages/09-1-eu-gdpr.md)
   - [09-2. EU 사법재판소 SRB 판결 (C-413/23 P)](pages/09-2-eu-srb-case.md)

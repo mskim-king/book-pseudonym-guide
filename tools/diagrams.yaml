@@ -2742,3 +2742,191 @@ diagrams:
         (위원 5명이면 3명 이상 참여)'
       color: red
     note: 정형 데이터는 가명처리 안전기준(삭제할 정보 목록)을 충족하면 DRB 심의를 면제할 수 있습니다
+
+  # ---------- 07-6 가명정보 활용 경진대회 / 07-7 분야별 사례 모음 ----------
+  - file: p07-6-comic-contest.png
+    kicker: 07-6 · 가명정보 활용 경진대회
+    layout: comic
+    columns: 2
+    title: '경진대회 수상작으로 보는 *가명정보의 변신* — 4컷'
+    subtitle: 2023~2025 가명정보 활용 경진대회 대상 사례 (보도 기준, 대화는 가상의 장면)
+    panels:
+    - color: red
+      sfx: 대상!
+      scene: 🏠 💳 🚨
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '전세사기 피해 정보랑 임대인 *신용정보*를 합치면 위험한 집주인을 미리 알 수 있대요!'
+      - who: 🦊
+        side: right
+        text: '2025년 서울시 전세사기 예방팀이야. 이름 대신 *결합키*로 합쳤지.'
+      caption: 주거·금융 · 위험 예측 모형
+    - color: indigo
+      scene: 📞 🗣️ 🛡️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '통화 중에 보이스피싱이면 알림이 울린다고요?'
+      - who: 🦊
+        side: right
+        text: '보이스피싱 음성을 글로 바꿔 *가명처리*한 2만 건으로 학습했어. 2024년 대상이야.'
+      caption: 통신·공공 · 범죄 예방
+    - color: emerald
+      scene: 🌲 🦽 📍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '자연휴양림 편의시설은 어디에 두면 좋을까요?'
+      - who: 🦊
+        side: right
+        text: '숙박자 정보와 통신 *이동정보*를 결합해 사회적 약자의 동선을 봤대. 산림청 사례야.'
+      caption: 관광·복지 · 시설 입지
+    - color: amber
+      sfx: 아이디어!
+      scene: 🚌 🌡️ 👵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '폭염 때 어르신이 많이 기다리는 *버스정류장*부터 그늘막을 놓자는 아이디어도 있었어요.'
+      - who: 🦊
+        side: right
+        text: '위치정보·교통카드·지표면 온도를 합친 2023년 아이디어 대상이야. 데이터가 *정책*이 되지.'
+      caption: 교통·복지 · 우선순위 정하기
+    note: 수상작 내용은 언론 보도를 정리한 것이며, 대화와 장면은 이해를 돕기 위한 가상 연출입니다
+
+  - file: p07-6-awards-2025.png
+    kicker: 07-6 · 가명정보 활용 경진대회
+    layout: cards
+    columns: 3
+    title: 2025 경진대회 *활용 부문 대상* 5팀
+    subtitle: 서로 다른 기관의 데이터를 *가명 결합*해 문제를 풀었습니다 (보도 기준)
+    cards:
+    - icon: 🏠
+      title: 서울시 전세사기 예방팀
+      desc: '전세사기 피해 정보
+
+        + KCB *임대인 신용정보*
+
+        → 위험 예측 모형'
+      color: red
+    - icon: 🚛
+      title: 넥스트 카고팀
+      desc: '항만 컨테이너 정보
+
+        + 화물차 고속도로 통행
+
+        → *국가 물류 흐름*'
+      color: indigo
+    - icon: 📞
+      title: 120다산콜재단
+      desc: '연 300만 건 민원 음성
+
+        → 문자 변환·*가명처리*
+
+        → AI 상담도우미'
+      color: teal
+    - icon: 👵
+      title: NH농협은행 빅데이터사업팀
+      desc: '금융 + 신용 + 통신 정보
+
+        → *시니어 고립 위험*
+
+        탐지 모델'
+      color: violet
+    - icon: ⚡
+      title: KEPCO-KBIZ-KCB팀
+      desc: '전기 이용 + 노란우산공제
+
+        + 신용정보
+
+        → *소상공인 대안신용평가*'
+      color: amber
+    note: 2025년 대회는 78개 팀이 참가해 24개 팀이 수상했습니다 (기술 4팀, 활용 20팀)
+
+  - file: p07-7-chat-sectors.png
+    kicker: 07-7 · 분야별 활용 사례 모음
+    layout: chat
+    title: 우리 분야에도 *가명정보 사례*가 있을까?
+    subtitle: 사례를 찾는 신입과 선배의 채팅 (가상의 대화, 사례는 보도 기준)
+    chat_title: 💬 데이터팀 단톡방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 선배, 가명정보 사례는 병원이랑 은행만 있는 줄 알았어요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 아니야. 관광, 물류, 에너지, 주거, 교육까지 다양해. 핵심은 *서로 다른 데이터의 결합*이야.
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 에너지요? 전기나 가스 데이터로 뭘 해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 전기 사용 정보로 *소상공인 신용평가*를 하고, 도시가스 사용량으로 실거주 여부를 판단하는 연구도 있어.
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 우리 기관 데이터도 다른 데이터와 만나면 쓸모가 커지겠네요!
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 그렇지. 먼저 *질문*을 정하고, 비슷한 사례가 어떤 데이터를 합쳤는지 보는 게 출발점이야.
+    note: 사례는 경진대회·성과공유회 보도를 정리한 것입니다 — 대화는 가상의 장면입니다
+
+  - file: p07-7-sector-map.png
+    kicker: 07-7 · 분야별 활용 사례 모음
+    layout: cards
+    columns: 4
+    title: 분야별 *가명정보 활용* 한눈에 보기
+    subtitle: 경진대회·성과공유회에서 소개된 사례 (보도 기준)
+    cards:
+    - icon: 🏝️
+      title: 관광
+      desc: '통신 이동 + 카드 소비
+
+        → *관광객 소비 행태*'
+      color: teal
+    - icon: 🚚
+      title: 교통·물류
+      desc: '항만 + 고속도로 통행
+
+        → *물류 흐름* 분석'
+      color: indigo
+    - icon: 📱
+      title: 통신·보안
+      desc: '보이스피싱 음성 가명처리
+
+        → *실시간 탐지*'
+      color: violet
+    - icon: 🤝
+      title: 복지·고용
+      desc: '고용보험 + 보육수당
+
+        → *정책 조합* 효과'
+      color: emerald
+    - icon: 🏘️
+      title: 주거
+      desc: '전세사기 피해 + 신용
+
+        → *위험 임대인* 예측'
+      color: red
+    - icon: ⚡
+      title: 에너지
+      desc: '전기·가스 사용량
+
+        → *대안신용·실거주* 판단'
+      color: amber
+    - icon: 🏛️
+      title: 공공행정
+      desc: '민원 음성·주차 체납
+
+        → *행정 서비스* 개선'
+      color: blue
+    - icon: 🎓
+      title: 교육·체육
+      desc: 'BK21 연구인력·국민체력100
+
+        → *성과·효과* 분석'
+      color: pink
+    note: 보건의료·금융은 07-1·07-2, 공공 결합 과제는 07-3에서 자세히 다룹니다
