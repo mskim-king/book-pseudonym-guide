@@ -3085,3 +3085,287 @@ diagrams:
         의료버스 정책 도달 진단'
       color: teal
     note: 각 사례의 기관·데이터·출처는 본문 표에 정리했습니다
+
+  # ---------- 장 소개 만화 (이 장에서 배우는 것 미리 보기) ----------
+  - file: ch01-comic-intro.png
+    kicker: 01장 · 가명정보 개요
+    layout: comic
+    columns: 2
+    title: 가면을 쓴 데이터, *가명정보*란? — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🙂 🎭 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 가명정보는 익명정보랑 같은 거예요?
+      - who: 🦊
+        side: right
+        text: 아니. *개인정보·가명정보·익명정보*는 구분이 달라. (01-1)
+      caption: 01-1 · 세 가지 정보의 구분
+    - color: emerald
+      scene: 📜 🗓️ 🏛️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 이 제도는 언제 생겼어요?
+      - who: 🦊
+        side: right
+        text: '*2020년 데이터 3법 개정*으로 도입됐어. (01-2)'
+      caption: 01-2 · 도입 배경
+    - color: teal
+      scene: 📊 🔬 🗄️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 아무 목적에나 쓸 수 있어요?
+      - who: 🦊
+        side: right
+        text: '*통계, 과학적 연구, 공익적 기록보존* 목적이야. (01-3)'
+      caption: 01-3 · 처리 가능 목적
+    - color: amber
+      scene: ⚖️ 🛡️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럼 안심하고 써도 되죠?
+      - who: 🦊
+        side: right
+        text: 목적과 *안전조치*를 지켜야 해. 다음 장부터 자세히 보자.
+      caption: 다음 · 법령과 기법
+      sfx: 시작!
+    note: 실무 안내이며 법률 자문이 아닙니다
+  - file: ch02-chat-intro.png
+    kicker: 02장 · 법령과 가이드라인
+    layout: chat
+    title: 가명정보의 *규칙*은 어디에 있나
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 개인정보팀 단톡방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 가명정보 규정은 어디서 봐요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 개인정보 보호법의 *가명정보 특례 조항*부터 보고, 개인정보위 *가이드라인*으로 실무를 확인해. (02-1, 02-2)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 병원이나 금융회사는 따로 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*분야별 가이드라인*이 있어. 보건의료 가이드라인은 2026년 11월 전부개정됐어. (02-3, 02-6)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 어기면 어떻게 돼요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*재식별 금지* 위반 등은 제재를 받아. 2026년 법 개정과 진행 중인 입법도 정리했어. (02-4, 02-5)'
+    note: 법령은 국가법령정보센터와 개인정보보호위원회 원문으로 확인하세요
+  - file: ch04-comic-intro.png
+    kicker: 04장 · 가명처리 기법
+    layout: comic
+    columns: 2
+    title: 지우고, 묶고, 가리고, *흔든다* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: ✂️ 📦 🔢
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 가명처리는 어떻게 해요?
+      - who: 🦊
+        side: right
+        text: '*삭제, 범주화·라운딩*처럼 정보를 줄이거나 묶어. (04-1, 04-2)'
+      caption: 04-1·04-2 · 삭제와 범주화
+    - color: emerald
+      scene: '🎭 🔐 #️⃣'
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 이름을 숨기는 방법은요?
+      - who: 🦊
+        side: right
+        text: '*마스킹, 암호화·해시·토큰화*가 있어. (04-3, 04-4)'
+      caption: 04-3·04-4 · 마스킹과 암호화
+    - color: teal
+      scene: 🎲 📏 🧮
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그래도 다시 알아볼 수 있으면요?
+      - who: 🦊
+        side: right
+        text: '*잡음 추가*를 쓰고, *k-익명성 같은 프라이버시 모델*로 위험을 재. (04-5, 04-6)'
+      caption: 04-5·04-6 · 잡음과 프라이버시 모델
+      sfx: 측정!
+    - color: amber
+      scene: 🖼️ 🎙️ 🧪
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 사진·음성이나 새 기술은요?
+      - who: 🦊
+        side: right
+        text: '*비정형 데이터 처리*와 *합성데이터·연합학습 같은 최신 기술*도 다뤄. (04-7, 04-8)'
+      caption: 04-7·04-8 · 비정형과 최신 기술
+    note: 예시 데이터는 모두 가상의 값입니다
+  - file: ch05-chat-intro.png
+    kicker: 05장 · 가명정보 결합
+    layout: chat
+    title: 다른 기관 데이터와 *안전하게 합치기*
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 개인정보팀 단톡방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 우리 데이터랑 다른 기관 데이터를 합치고 싶어요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 직접 합치면 안 되고 *결합 절차*를 따라야 해. *결합전문기관과 결합키관리기관*이 맡아. (05-1, 05-2)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 합친 데이터는 바로 가져와요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*반출 심사*를 거쳐야 해. 선도사례로 활용법도 볼 수 있어. (05-3, 05-4)'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 분야마다 결합하는 곳이 달라요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*금융, 보건의료, 공공·기타* 분야별로 정리했고, *국가 지원 제도*도 있어. (05-5~05-8)'
+    note: 실무 안내이며 법률 자문이 아닙니다
+  - file: ch07-comic-intro.png
+    kicker: 07장 · 활용 사례
+    layout: comic
+    columns: 2
+    title: 다른 곳은 *어떻게* 쓰고 있을까 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🏥 💳 🏛️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 실제로 가명정보를 쓴 사례가 있어요?
+      - who: 🦊
+        side: right
+        text: '*보건의료·금융·공공* 분야 사례부터 보자. (07-1~07-3)'
+      caption: 07-1~07-3 · 대표 분야
+    - color: emerald
+      scene: 🏆 🗺️ 🤝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 더 다양한 분야는요?
+      - who: 🦊
+        side: right
+        text: '*경진대회 수상작*과 *관광·물류·에너지 등 분야별 사례*, *복지 사례*를 모았어. (07-6~07-8)'
+      caption: 07-6~07-8 · 다양한 분야
+    - color: teal
+      scene: 📈 🔬 📝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 우리도 잘 쓰려면요?
+      - who: 🦊
+        side: right
+        text: '*활용 증진 전략*과 *연구하는 방법*을 정리했어. (07-4, 07-5)'
+      caption: 07-4·07-5 · 전략과 연구 방법
+    - color: amber
+      scene: ❓ 🧩 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 어디서부터 시작해요?
+      - who: 🦊
+        side: right
+        text: '*질문*을 먼저 정하고 비슷한 사례가 어떤 데이터를 합쳤는지 봐.'
+      caption: 원칙 · 질문부터
+      sfx: 발견!
+    note: 사례 내용은 보도·공개 자료 기준입니다
+  - file: ch09-chat-intro.png
+    kicker: 09장 · 해외 제도와 사례
+    layout: chat
+    title: 나라마다 다른 이름, *같은 고민*
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 개인정보팀 단톡방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 해외에도 가명정보 제도가 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: EU는 *GDPR과 EDPB 가명처리 지침*, 그리고 *SRB 판결*이 중요해. (09-1, 09-2)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 영국이랑 미국은요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 영국은 *ICO 지침*, 미국은 *HIPAA 비식별 조치*를 봐. (09-3, 09-4)
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 일본은요? 우리랑 비교하면요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 일본은 *가명가공정보*. *국가별 비교와 시사점*도 정리했어. (09-5, 09-6)
+    note: 해외 제도는 1차 자료를 우선 출처로 확인했습니다
+  - file: ch90-comic-intro.png
+    kicker: 90 · 참고자료
+    layout: comic
+    columns: 2
+    title: 막힐 때 펼쳐 보는 *참고자료* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📖 ❓ 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 결합키, 재식별… 용어가 헷갈려요.
+      - who: 🦊
+        side: right
+        text: '*용어집*에서 바로 찾아. (90-1)'
+      caption: 90-1 · 용어집
+    - color: emerald
+      scene: 🔗 📜 🏛️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 법령 원문을 직접 보고 싶어요.
+      - who: 🦊
+        side: right
+        text: 각 페이지 끝 *근거·출처* 표에 원문 링크가 있어.
+      caption: 근거·출처 · 원문 확인
+    - color: teal
+      scene: 🧭 📑 🔀
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 관련 내용은 어디서 이어 봐요?
+      - who: 🦊
+        side: right
+        text: 페이지마다 *관련 페이지* 목록을 따라가.
+      caption: 관련 페이지 · 이어 읽기
+    - color: amber
+      scene: 📚 🔖 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 본문 읽다 막히면요?
+      - who: 🦊
+        side: right
+        text: 참고자료부터 펼쳐 보고 *해당 장*으로 돌아가.
+      caption: 활용 · 필요할 때 펼치기
+    note: 법령과 지침은 원문으로 확인하세요

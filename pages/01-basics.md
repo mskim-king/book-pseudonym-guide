@@ -2,6 +2,8 @@
 
 ![개인정보 · 가명정보 · 익명정보](../assets/ch01-spectrum.png)
 
+![가면을 쓴 데이터, 가명정보란? — 만화](../assets/ch01-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

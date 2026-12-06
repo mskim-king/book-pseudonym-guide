@@ -2,6 +2,8 @@
 
 ![가명정보 특례 조항 한눈에 보기](../assets/ch02-law-map.png)
 
+![가명정보의 규칙은 어디에 있나 — 채팅](../assets/ch02-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]
