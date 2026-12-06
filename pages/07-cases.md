@@ -2,6 +2,8 @@
 
 ![분야별 활용 사례 유형](../assets/ch07-cases.png)
 
+![다른 곳은 어떻게 쓰고 있을까 — 만화](../assets/ch07-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

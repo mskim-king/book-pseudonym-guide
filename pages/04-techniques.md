@@ -4,6 +4,8 @@
 
 ![가명처리 기법의 위험·유용성 지도](../assets/p04-tech-scatter.png)
 
+![지우고, 묶고, 가리고, 흔든다 — 만화](../assets/ch04-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]
