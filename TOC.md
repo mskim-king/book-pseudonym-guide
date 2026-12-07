@@ -14,6 +14,7 @@
 - [03. 가명처리 절차](pages/03-process.md)
   - [03-1. 1단계: 목적 설정 등 사전 준비](pages/03-1-step1-prepare.md)
   - [03-2. 2단계: 위험성 검토](pages/03-2-step2-risk.md)
+  - [03-3. 3단계: 가명처리](pages/03-3-step3-process.md)
 - [04. 가명처리 기법](pages/04-techniques.md)
   - [04-1. 삭제·부분삭제](pages/04-1-deletion.md)
   - [04-2. 범주화·라운딩](pages/04-2-generalization.md)

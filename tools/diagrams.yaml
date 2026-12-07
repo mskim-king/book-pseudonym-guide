@@ -3479,3 +3479,65 @@ diagrams:
         text: '제3자 제공이라 우리가 *통제할 수 있는지*에 따라 중위험이나 고위험이 돼.'
       caption: 제3자 제공 · 통제 가능 여부
     note: 등장인물과 상황은 설명용 가상 예시입니다
+  - file: p03-3-loop.png
+    kicker: 03-3 · 3단계 가명처리
+    layout: flow
+    title: 가명처리는 *한 번에 끝나지 않습니다*
+    subtitle: 계획 → 처리 → 자체 검수를 기준을 만족할 때까지 반복 (이 책의 실무 정리)
+    steps:
+      - { icon: "📝", title: 항목별 계획, desc: "2단계 위험 표시를\n보고 항목마다\n*기법과 수준* 정하기", color: blue }
+      - { icon: "🎭", title: 가명처리, desc: "삭제·범주화·\n가명 처리 등\n04장 기법 적용", color: teal }
+      - { icon: "🔑", title: 추가정보 분리, desc: "대응표·키는\n*분리 보관*\n(제28조의4)", color: indigo }
+      - { icon: "🔍", title: 자체 검수, desc: "혼자인 조합·\n튀는 값 확인\n*목적 달성* 확인", color: amber }
+      - { icon: "📒", title: 처리 내역 기록, desc: "적용 기법·수준,\n삭제 건수,\n검수 결과", color: emerald }
+    note: 검수에서 문제가 나오면 계획으로 돌아가 수준을 조정합니다
+
+  - file: p03-3-comic-process.png
+    kicker: 03-3 · 3단계 가명처리
+    layout: comic
+    columns: 2
+    title: '처리했는데 아직 *혼자인 사람*이 있다고? — 4컷'
+    subtitle: 쇼핑몰 데이터팀의 가명처리 작업 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📝 🎭
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '이름은 지우고, 생년월일은 연령대로, 우편번호는 앞 3자리로 바꿨어요!'
+      - who: 🦊
+        side: right
+        text: '좋아. 항목마다 *어떤 기법을 얼마나* 썼는지 계획표에 적어 둬.'
+      caption: 항목별 계획 · 기법과 수준
+    - color: amber
+      scene: 🔍 👤 ❗
+      sfx: 아직 1명!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '이제 *자체 검수*. 연령대·지역이 같은 사람이 혼자인 경우가 있어?'
+      - who: 🐣
+        side: right
+        text: '60대·134 지역은 한 명뿐이에요. 이 행은 삭제하고 기록할게요.'
+      caption: 자체 검수 · 혼자인 조합 찾기
+    - color: teal
+      scene: 🗝️ 🔒 🗄️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '가명ID 만들 때 쓴 키는 제 노트북에 두면 되죠?'
+      - who: 🦊
+        side: right
+        text: '안 돼. 키와 대응표는 *추가정보*라 분석하는 사람과 *분리 보관*해야 해.'
+      caption: 추가정보 · 분리 보관
+    - color: red
+      scene: 📊 ✅ 📒
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '마지막으로, 처리한 데이터로 *연령대별 통계*가 제대로 나오는지 봐.'
+      - who: 🐣
+        side: right
+        text: '목적도 달성되고 혼자인 사람도 0명! 처리 내역에 남겨 둘게요.'
+      caption: 목적 달성 확인 · 기록
+    note: 등장인물과 상황은 설명용 가상 예시입니다
