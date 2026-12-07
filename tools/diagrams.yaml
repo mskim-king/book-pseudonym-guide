@@ -3369,3 +3369,52 @@ diagrams:
         text: 참고자료부터 펼쳐 보고 *해당 장*으로 돌아가.
       caption: 활용 · 필요할 때 펼치기
     note: 법령과 지침은 원문으로 확인하세요
+  - file: p03-1-comic-prepare.png
+    kicker: 03-1 · 1단계 목적 설정 등 사전 준비
+    layout: comic
+    columns: 2
+    title: '가명처리 전에 먼저 정할 것 — *목적*부터 4컷'
+    subtitle: 쇼핑몰 데이터팀의 첫 회의 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 💾 📊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '고객 데이터 전부 가명처리해 두면 나중에 뭐든 쓸 수 있겠죠?'
+      - who: 🦊
+        side: right
+        text: '반대야. *목적*을 먼저 정해야 어떤 항목이 필요한지 보여.'
+      caption: 목적 설정 · 가장 먼저
+    - color: amber
+      scene: 📝 🎯 🔍
+      sfx: 구체적으로!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '목적은 그냥 "데이터 분석"이라고 쓰면 될까요?'
+      - who: 🦊
+        side: right
+        text: '너무 넓어. "연령대별 구매 패턴 *통계작성*"처럼 무엇을 왜 하는지 써.'
+      caption: 목적 적합성 · 법이 정한 목적인가
+    - color: teal
+      scene: 📋 ✂️ ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '연령대 통계에 이름·전화번호가 필요할까?'
+      - who: 🐣
+        side: right
+        text: '아니요! 생년월일·구매일·품목·금액이면 돼요. *필요한 항목만* 고를게요.'
+      caption: 처리 대상 선정 · 덜 담을수록 안전
+    - color: red
+      scene: 👥 🏢 🗂️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '누가 어디서 쓰는지도 지금 적어 둬요?'
+      - who: 🦊
+        side: right
+        text: '응, *활용 주체와 처리 환경*을 정해 두면 2단계 위험성 검토가 쉬워져.'
+      caption: 안전조치·서류 준비 · 다음 단계로
+    note: 등장인물과 상황은 설명용 가상 예시입니다
