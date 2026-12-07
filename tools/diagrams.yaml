@@ -3541,3 +3541,67 @@ diagrams:
         text: '목적도 달성되고 혼자인 사람도 0명! 처리 내역에 남겨 둘게요.'
       caption: 목적 달성 확인 · 기록
     note: 등장인물과 상황은 설명용 가상 예시입니다
+  - file: p03-4-review-items.png
+    kicker: 03-4 · 4단계 적정성 검토
+    layout: cards
+    columns: 3
+    title: 적정성 검토에서 보는 *6가지*
+    subtitle: 2022년 개정판 보도에 나온 검토 부문 — 1~3단계 결과물을 *다시 읽는* 단계입니다
+    cards:
+      - { icon: "📂", title: 필요서류, desc: "1~3단계 기록이\n빠짐없이 있는가", color: slate }
+      - { icon: "🎯", title: 목적 적합성, desc: "*통계작성·과학적 연구·\n공익적 기록보존*에\n해당하는가 (1단계)", color: blue }
+      - { icon: "🔍", title: 식별 위험성, desc: "데이터 자체와\n처리 환경의 위험을\n제대로 봤는가 (2단계)", color: violet }
+      - { icon: "🛠️", title: 가명처리 방법·수준, desc: "항목별 기법과\n*수준*이 위험에\n맞는가 (3단계 계획)", color: teal }
+      - { icon: "🎭", title: 가명처리 결과, desc: "계획대로 처리됐고\n혼자인 사람이\n남지 않았는가", color: amber }
+      - { icon: "📊", title: 목적 달성 가능성, desc: "처리된 데이터로\n*목적을 이룰 수*\n있는가", color: emerald }
+    note: 부적정 판단이 나오면 해당 단계로 돌아가 보완한 뒤 다시 검토합니다 (이 책의 실무 흐름)
+
+  - file: p03-4-comic-review.png
+    kicker: 03-4 · 4단계 적정성 검토
+    layout: comic
+    columns: 2
+    title: '내가 만든 결과를 *다른 눈*으로 — 적정성 검토 4컷'
+    subtitle: 쇼핑몰 데이터팀의 검토 회의 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📂 🧑‍⚖️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '가명처리 다 했어요. 이제 바로 분석팀에 넘기면 되죠?'
+      - who: 🦊
+        side: right
+        text: '그 전에 *적정성 검토*. 목적·위험·처리 결과를 다른 사람이 다시 봐야 해.'
+      caption: 4단계 · 넘기기 전에 검토
+    - color: amber
+      scene: 🟢 🟡 🔴
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '누가 검토해요? 매번 위원회를 열어야 하나요?'
+      - who: 🦊
+        side: right
+        text: '2026 개정은 *위험도*에 따라 달라. 내부 활용 저위험이면 담당자 검토로 돼.'
+      caption: 검토 방법 · 위험도별로
+    - color: teal
+      scene: 📋 🔍 ❓
+      sfx: 질문!
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '검토자가 물을 거야. "이 수준으로 처리해도 *목적을 달성*할 수 있나요?"'
+      - who: 🐣
+        side: right
+        text: '3단계 검수 결과랑 통계 시험 결과를 같이 보여 드릴게요!'
+      caption: 검토 항목 · 근거로 답하기
+    - color: red
+      scene: ↩️ 🛠️ ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '지역을 더 넓히라는 의견이 나왔어요.'
+      - who: 🦊
+        side: right
+        text: '그럼 *3단계로 돌아가* 보완하고, 결과를 기록해서 다시 검토받으면 돼.'
+      caption: 부적정 · 돌아가서 보완
+    note: 등장인물과 상황은 설명용 가상 예시입니다
