@@ -3418,3 +3418,64 @@ diagrams:
         text: '응, *활용 주체와 처리 환경*을 정해 두면 2단계 위험성 검토가 쉬워져.'
       caption: 안전조치·서류 준비 · 다음 단계로
     note: 등장인물과 상황은 설명용 가상 예시입니다
+  - file: p03-2-risk-levels.png
+    kicker: 03-2 · 2단계 위험성 검토
+    layout: cards
+    columns: 3
+    title: 2026 개정 가이드라인의 *위험도 3단계*
+    subtitle: '*누가* 쓰는가 × *어떤 환경*에서 처리하는가 (보도된 개인정보보호위원회 설명 기준)'
+    cards:
+      - { icon: "🟢", title: 저위험, desc: "같은 처리자의 *내부 활용*\n\n담당자 검토만으로 처리\n필요 최소한의 서류", color: emerald }
+      - { icon: "🟡", title: 중위험, desc: "제3자 제공 +\n제공기관이 *통제할 수 있는 환경*\n\n내부위원 2인 이상 심의\n(서면·온라인 가능)", color: amber }
+      - { icon: "🔴", title: 고위험, desc: "제3자 제공 +\n*통제할 수 없는 환경*\n\n3인 이상 적정성 검토위원회\n(외부 전문가 참여 권고)", color: red }
+    note: 사례 특수성과 내부 지침에 따라 위험도를 올리거나 내릴 수 있습니다 — 판단 근거를 기록하세요
+
+  - file: p03-2-comic-risk.png
+    kicker: 03-2 · 2단계 위험성 검토
+    layout: comic
+    columns: 2
+    title: '같은 데이터인데 위험도가 다르다고? — *누가, 어디서* 4컷'
+    subtitle: 쇼핑몰 데이터팀의 위험성 검토 회의 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📋 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '이름이랑 전화번호는 1단계에서 뺐어요. 이제 위험은 없죠?'
+      - who: 🦊
+        side: right
+        text: '아직이야. 생년월일·주소·구매 기록이 *조합*되면 한 사람이 드러날 수 있어.'
+      caption: 데이터 자체의 위험 · 조합을 본다
+    - color: amber
+      scene: 💎 👤 ❗
+      sfx: 딱 한 명!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '읍 단위에서 고가 명품을 매달 사는 90대 고객은 딱 한 명이네요.'
+      - who: 🦊
+        side: right
+        text: '그런 *튀는 값*이 재식별 위험이야. 3단계에서 어떻게 처리할지 표시해 둬.'
+      caption: 희귀값 · 혼자인 사람 찾기
+    - color: teal
+      scene: 🏢 🔒 🖥️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '우리 분석팀이 통제된 내부 서버에서만 쓰면 *저위험*이야.'
+      - who: 🐣
+        side: right
+        text: '그럼 담당자 검토로 끝나는 거네요!'
+      caption: 처리 환경 · 내부 활용
+    - color: red
+      scene: 🤝 📤 🌐
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '협력사에 파일로 주면요?'
+      - who: 🦊
+        side: right
+        text: '제3자 제공이라 우리가 *통제할 수 있는지*에 따라 중위험이나 고위험이 돼.'
+      caption: 제3자 제공 · 통제 가능 여부
+    note: 등장인물과 상황은 설명용 가상 예시입니다
