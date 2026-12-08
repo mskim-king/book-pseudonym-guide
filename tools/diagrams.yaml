@@ -4030,3 +4030,65 @@ diagrams:
       - { icon: "🎭", title: 가명처리, desc: "삭제·대체·\n범주화 (04장)", color: violet }
       - { icon: "📊", title: 평가·보완, desc: "정답 표본으로\n*정밀도·재현율*", color: emerald }
     note: "미탐(놓친 식별자)은 그대로 남으므로 재현율을 먼저 확인하고, 놓친 유형을 규칙·사전에 보완합니다"
+  - file: p08-3-comic-ontology.png
+    kicker: 08-3 · 개인정보 항목 온톨로지로 분류하기
+    layout: comic
+    columns: 2
+    title: '컬럼 300개, *같은 뜻 다른 이름* — 4컷'
+    subtitle: 새 시스템 데이터를 받은 날 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🗂️ 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'rrn, 주민번호, jumin_no… 다 같은 거죠? 컬럼이 300개예요.'
+      - who: 🦊
+        side: right
+        text: '그래서 *같은 뜻의 이름*을 한 유형에 묶어 두는 거야.'
+      caption: 이름은 달라도 뜻은 하나
+    - color: amber
+      scene: 🌳 ⬆️ 📜
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '주민번호는 식별자예요, 고유식별정보예요?'
+      - who: 🦊
+        side: right
+        text: '둘 다! 고유식별정보는 *식별자의 하위 유형*이라 처리 방법을 물려받아.'
+      caption: 상위 유형에서 물려받기
+    - color: red
+      scene: 🩺 ⚖️ ⚠️
+      sfx: 민감!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '진단코드는 그냥 숫자인데요?'
+      - who: 🦊
+        side: right
+        text: '건강정보는 *민감정보*야. 법 제23조 근거까지 함께 붙여 둬.'
+      caption: 근거도 함께 연결
+    - color: emerald
+      scene: 📝 🧑‍💻 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'memo_text는 어디에도 안 맞아요.'
+      - who: 🦊
+        side: right
+        text: '*미분류*로 표시하고 사람이 검토. 그게 체계가 커지는 방법이야.'
+      caption: 미분류는 사람이 검토
+    note: '항목 유형 체계(온톨로지)가 있으면 새 데이터도 같은 기준으로 빠르게 분류할 수 있습니다'
+  - file: p08-3-item-types.png
+    kicker: 08-3 · 개인정보 항목 온톨로지로 분류하기
+    layout: cards
+    columns: 3
+    title: 항목을 *두 가지 눈*으로 분류하기
+    subtitle: 위 줄은 법이 정한 유형, 아래 줄은 가명처리에서의 역할 (이 책의 실무 정리)
+    cards:
+      - { icon: "👤", title: 개인정보, desc: "살아 있는 개인을 알아볼 수 있는 정보\n*법 제2조 제1호*", color: indigo }
+      - { icon: "🪪", title: 고유식별정보, desc: "주민등록번호·여권번호·\n운전면허번호·외국인등록번호\n*법 제24조·시행령 제19조*", color: amber }
+      - { icon: "🩺", title: 민감정보, desc: "사상·신념, 정치적 견해, 건강,\n유전정보, 생체인식정보 등\n*법 제23조·시행령 제18조*", color: red }
+      - { icon: "🎯", title: 식별자, desc: "그 자체로 개인을 가리킴\n이름·전화·고객번호\n→ *삭제·가명키*", color: violet }
+      - { icon: "🧩", title: 준식별자, desc: "조합되면 좁혀짐\n생년월일·성별·지역\n→ *범주화·k 확인*", color: teal }
+      - { icon: "📈", title: 기타 속성·희귀값, desc: "구매금액·드문 값\n→ *상·하단 코딩*\n자유 기술은 04-7", color: emerald }
