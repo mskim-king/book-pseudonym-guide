@@ -4192,3 +4192,45 @@ diagrams:
       - { icon: "🤝", title: 제공과 결합, desc: "제3자 제공, 다른 기관과\n결합 *05장*", color: amber }
       - { icon: "🔐", title: 관리와 파기, desc: "추가정보·기록 3년·\n지체 없이 파기 *06장*", color: emerald }
       - { icon: "🤖", title: AI와 최신 쟁점, desc: "LLM 입력·합성데이터·\n사망자 정보 *08장·02-5*", color: red }
+  - file: p90-3-chat-links.png
+    kicker: 90-3 · 참고 링크 모음
+    layout: chat
+    title: 기사 말고 *원문*은 어디서 봐요?
+    subtitle: 신입과 선배의 채팅 (가상의 대화)
+    chat_title: 💬 개인정보팀 질문방
+    messages:
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 기사마다 가이드라인 설명이 조금씩 달라요. 뭘 믿어야 해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '법은 *국가법령정보센터*, 가이드라인은 *개인정보보호위원회* 원문이 기준이야.'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 결합은요? 해외 제도는요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '결합은 *결합지원·결합전문기관 누리집*, 해외는 *EUR-Lex·EDPB·ICO·HHS·일본 PPC* 같은 1차 자료.'
+    - name: 신입 하늘
+      avatar: 🐣
+      text: 기사나 해설은 안 봐도 돼요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '흐름 파악엔 좋아. 대신 *원문으로 한 번 더* 확인하고 인용하자.'
+    note: 링크는 2026-12-08에 확인했습니다 — 기관 누리집 주소는 바뀔 수 있습니다
+  - file: p90-3-link-map.png
+    kicker: 90-3 · 참고 링크 모음
+    layout: cards
+    columns: 3
+    title: 참고 링크 *6가지 묶음*
+    subtitle: 원문(1차 자료)을 먼저, 해설은 그다음에
+    cards:
+      - { icon: "⚖️", title: 법령, desc: "국가법령정보센터\n개인정보 보호법·시행령\n*현행 원문*", color: indigo }
+      - { icon: "🏛️", title: 가이드라인·안내서, desc: "개인정보보호위원회\n가명정보·합성데이터·AI\n*안내서 원문*", color: teal }
+      - { icon: "🤝", title: 결합·지원 제도, desc: "결합지원, 결합전문기관,\n가명정보 지원 플랫폼\n*신청·절차*", color: amber }
+      - { icon: "📚", title: 사례집·데이터, desc: "우수사례집, MDIS,\n보건의료빅데이터\n*활용 아이디어*", color: emerald }
+      - { icon: "🌍", title: 해외 1차 자료, desc: "EUR-Lex·EDPB·ICO·\nHHS·eCFR·일본 PPC\n*원문 우선*", color: violet }
+      - { icon: "🤖", title: AI·도구, desc: "OWASP LLM02·Presidio·\nKLUE·논문\n*기술 참고*", color: red }
