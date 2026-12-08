@@ -3850,3 +3850,51 @@ diagrams:
         text: '처리 기록은 파기한 날부터 *3년 이상* 보관할게요!'
       caption: 파기 기록 · 3년 이상 보관
     note: 등장인물과 상황은 설명용 가상 예시입니다
+  - file: p07-5-comic-start.png
+    kicker: 07-5 · 가명정보로 연구하는 방법
+    layout: comic
+    columns: 2
+    title: '연구 질문 하나로 *가명정보 연구* 시작하기 — 4컷'
+    subtitle: 대학원생과 선배의 대화 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📊 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '논문에 병원 데이터를 쓰고 싶은데, 어디서부터 해요?'
+      - who: 🦊
+        side: right
+        text: '먼저 *연구 질문*과 꼭 필요한 항목부터 적어 봐.'
+      caption: ① 목적과 항목
+    - color: amber
+      scene: 🏥 🤝 🏦
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '다른 기관 데이터랑 합쳐야 답이 나와요.'
+      - who: 🦊
+        side: right
+        text: '그럼 *결합전문기관*을 거치는 경로야. 경로부터 고르자.'
+      caption: ② 연구 경로 고르기
+    - color: violet
+      scene: 🔍 🧩 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '가명처리하고 검토까지 받으면 끝이죠?'
+      - who: 🦊
+        side: right
+        text: '분석 결과를 들고 나갈 때 *반출 심사*도 있어.'
+      caption: ③ 처리·검토·분석
+    - color: emerald
+      scene: 📄 📝 🗄️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '논문엔 *작은 칸을 가린 통계표*만, 처리 내역은 기록으로.'
+      - who: 🐣
+        side: right
+        text: '연구 끝나면 파기하고 기록은 남길게요!'
+      caption: ④ 결과 공개·기록·파기
+    note: '이 책의 실무 정리: 질문 → 경로 → 처리·검토 → 반출·기록 순서로 준비합니다'
