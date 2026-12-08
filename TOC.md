@@ -62,3 +62,4 @@
   - [09-6. 국가별 비교와 우리에게 주는 시사점](pages/09-6-comparison.md)
 - [90. 참고자료](pages/90-reference.md)
   - [90-1. 용어집](pages/90-1-glossary.md)
+  - [90-2. 자주 묻는 질문](pages/90-2-faq.md)
