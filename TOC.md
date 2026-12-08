@@ -48,6 +48,8 @@
   - [07-6. 가명정보 활용 경진대회 수상 사례 (2023~2026)](pages/07-6-contest.md)
   - [07-7. 분야별 활용 사례 모음 (관광·물류·에너지·주거 등)](pages/07-7-sector-cases.md)
   - [07-8. 복지 분야 사례](pages/07-8-welfare.md)
+- [08. AI 시대의 가명정보](pages/08-ai-era.md)
+  - [08-1. LLM에 개인정보를 입력할 때의 위험](pages/08-1-llm-risk.md)
 - [09. 해외 제도와 사례](pages/09-global.md)
   - [09-1. EU GDPR과 EDPB 가명처리 지침(01/2025)](pages/09-1-eu-gdpr.md)
   - [09-2. EU 사법재판소 SRB 판결 (C-413/23 P)](pages/09-2-eu-srb-case.md)
