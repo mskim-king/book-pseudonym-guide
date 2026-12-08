@@ -4092,3 +4092,61 @@ diagrams:
       - { icon: "🎯", title: 식별자, desc: "그 자체로 개인을 가리킴\n이름·전화·고객번호\n→ *삭제·가명키*", color: violet }
       - { icon: "🧩", title: 준식별자, desc: "조합되면 좁혀짐\n생년월일·성별·지역\n→ *범주화·k 확인*", color: teal }
       - { icon: "📈", title: 기타 속성·희귀값, desc: "구매금액·드문 값\n→ *상·하단 코딩*\n자유 기술은 04-7", color: emerald }
+  - file: p08-4-comic-synthetic.png
+    kicker: 08-4 · 합성데이터와 가명정보
+    layout: comic
+    columns: 2
+    title: '가짜 데이터인데 *진짜 그 사람*이? — 4컷'
+    subtitle: AI 학습용 합성데이터를 만든 날 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 🧪 🎉
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '합성데이터 만들었어요! 가짜니까 마음대로 공개해도 되죠?'
+      - who: 🦊
+        side: right
+        text: '먼저 *원본과 얼마나 가까운지*부터 재 보자.'
+      caption: 합성 = 자동으로 안전?
+    - color: red
+      scene: 🔍 👴 ❗
+      sfx: 똑같다!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '어… 60대·의사·희귀질환 조합이 원본이랑 똑같은 게 있어요.'
+      - who: 🦊
+        side: right
+        text: '원본에 *한 명뿐인 사람*이 그대로 나온 거야.'
+      caption: 안전성 · 원본 재현
+    - color: amber
+      scene: 📉 🧩 🤔
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '그럼 항목마다 따로 뽑으면요?'
+      - who: 🦊
+        side: right
+        text: '안전해지지만 *직업과 진단의 관계*가 깨져. 쓸모가 줄지.'
+      caption: 유용성 · 관계 보존
+    - color: emerald
+      scene: ⚖️ 📋 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '*안전성과 유용성을 함께* 검증하고, 결과를 기록해서 심의받자.'
+      - who: 🐣
+        side: right
+        text: '가짜도 검증이 필요하군요!'
+      caption: 둘 다 재고 기록
+    note: '합성데이터도 원본에서 나옵니다 — 안전성·유용성을 함께 검증합니다'
+  - file: p08-4-tradeoff.png
+    kicker: 08-4 · 합성데이터와 가명정보
+    layout: cards
+    columns: 2
+    title: 두 생성 방식의 *안전성 vs 유용성*
+    subtitle: code/10_synthetic_check.py 실제 실행 결과 (가상 원본 7명 → 합성 20건)
+    cards:
+      - { icon: "🎲", title: A 항목별 독립 추출, desc: "원본과 똑같은 레코드(DCR 0) 0건\n한 명뿐인 조합 재현 0건\n교사의 천식·비염 비율 62% (원본 100%)\n→ 안전에 가깝지만 *관계가 깨짐*", color: indigo }
+      - { icon: "📄", title: B 원본 행 변형, desc: "원본과 똑같은 레코드(DCR 0) 10건\n한 명뿐인 조합 재현 2건\n교사의 천식·비염 비율 100% (원본 100%)\n→ 쓸모는 크지만 *원본을 거의 복사*", color: red }

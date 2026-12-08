@@ -52,6 +52,7 @@
   - [08-1. LLM에 개인정보를 입력할 때의 위험](pages/08-1-llm-risk.md)
   - [08-2. AI로 식별자 자동 탐지하기](pages/08-2-ai-detection.md)
   - [08-3. 개인정보 항목 온톨로지로 분류하기](pages/08-3-ontology.md)
+  - [08-4. 합성데이터와 가명정보](pages/08-4-synthetic.md)
 - [09. 해외 제도와 사례](pages/09-global.md)
   - [09-1. EU GDPR과 EDPB 가명처리 지침(01/2025)](pages/09-1-eu-gdpr.md)
   - [09-2. EU 사법재판소 SRB 판결 (C-413/23 P)](pages/09-2-eu-srb-case.md)
