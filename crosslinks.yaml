@@ -27,6 +27,18 @@ pages:
       id: 496187
       chapter: '01'
       why: AI 학습에 쓰는 데이터가 왜 중요한지
+  08-1-llm-risk:
+  - to:
+    - book: ai
+      id: 496538
+      chapter: 08
+      why: AI에 입력하기 전에 개인정보를 지우고 바꾸는 습관
+  08-3-ontology:
+  - to:
+    - book: ontology
+      id: 496510
+      chapter: 08
+      why: 같은 개인정보 항목 온톨로지를 RDF·OWL·SPARQL로 만들고 질의하기
   07-5-research-methods:
   - to:
     - book: quant
