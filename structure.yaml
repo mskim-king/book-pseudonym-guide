@@ -104,6 +104,7 @@ chapters:
       - { slug: contest,        title: 가명정보 활용 경진대회 수상 사례 (2023~2026), tags: [사례, 경진대회] }
       - { slug: sector-cases,   title: "분야별 활용 사례 모음 (관광·물류·에너지·주거 등)", tags: [사례, 분야별] }
       - { slug: welfare,        title: 복지 분야 사례, tags: [사례, 복지] }
+      - { slug: nh-alt-credit, title: "NH농협은행 대안신용평가 사례: 비금융 정보로 씬파일러 평가하기 (2026)", tags: [사례, 금융, 대안신용평가], see_also: ["05-5. 금융 분야 결합 (데이터전문기관)"] }
 
   - id: "08"
     slug: ai-era

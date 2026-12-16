@@ -4234,3 +4234,57 @@ diagrams:
       - { icon: "📚", title: 사례집·데이터, desc: "우수사례집, MDIS,\n보건의료빅데이터\n*활용 아이디어*", color: emerald }
       - { icon: "🌍", title: 해외 1차 자료, desc: "EUR-Lex·EDPB·ICO·\nHHS·eCFR·일본 PPC\n*원문 우선*", color: violet }
       - { icon: "🤖", title: AI·도구, desc: "OWASP LLM02·Presidio·\nKLUE·논문\n*기술 참고*", color: red }
+
+  # ---------- 07-9 NH농협은행 대안신용평가 ----------
+  - file: p07-9-comic-nh-alt-credit.png
+    kicker: 07-9 · 대안신용평가 사례
+    layout: comic
+    columns: 2
+    title: '*비금융 정보*로 신용을 입체적으로 — 4컷'
+    subtitle: NH농협은행 대안신용평가 (보도 기준, 대화는 가상의 장면)
+    panels:
+    - color: indigo
+      scene: 🧑 📉 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 대출 기록이 *거의 없는* 사람은 신용을 어떻게 평가해요?
+      caption: 씬파일러
+    - color: amber
+      scene: 📱 💡 🛒
+      bubbles:
+      - who: 🦊
+        side: right
+        text: 통신·소액결제에 *공과금·소비 정보*를 더해 입체적으로 보려는 거야.
+      caption: 대안정보
+    - color: teal
+      scene: 🔗 🔒
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 여러 기관 정보를 합칠 땐 *가명정보 결합 경로*를 거쳐야겠죠?
+      - who: 🦊
+        side: right
+        text: 맞아. 다만 기사엔 *결합 방식이 안 나와*. 그건 따로 확인해야 해.
+      caption: 결합 경로
+    - color: green
+      scene: 📰 ✅
+      bubbles:
+      - who: 🦊
+        side: left
+        text: 보도로 *확인한 것*과 *확인하지 못한 것*을 나눠 적어 두자.
+      caption: 출처 구분
+  - file: p07-9-cards-data.png
+    kicker: 07-9 · 사용한 정보
+    layout: cards
+    columns: 3
+    title: 기존 정보에 *대안정보*를 더하다
+    subtitle: CEOSCORE DAILY 보도 기준
+    cards:
+      - { icon: "📞", title: 통신정보, desc: "*기존에 활용*하던\n정보", color: blue }
+      - { icon: "💳", title: 소액결제정보, desc: "*기존에 활용*하던\n정보", color: purple }
+      - { icon: "💡", title: 공과금정보, desc: "*추가*한 대안정보", color: orange }
+      - { icon: "🛒", title: 소비패턴정보, desc: "쇼핑 등\n*추가*한 대안정보", color: teal }
+      - { icon: "📊", title: 1만여 개, desc: "분석한 *대안정보 규모*\n(단위는 기사에 없음)", color: green }
+    note: "결합 방식·법적 근거·성능 수치는 *기사에 없음*"
+
