@@ -48,6 +48,7 @@
   - [07-6. 가명정보 활용 경진대회 수상 사례 (2023~2026)](pages/07-6-contest.md)
   - [07-7. 분야별 활용 사례 모음 (관광·물류·에너지·주거 등)](pages/07-7-sector-cases.md)
   - [07-8. 복지 분야 사례](pages/07-8-welfare.md)
+  - [07-9. NH농협은행 대안신용평가 사례: 비금융 정보로 씬파일러 평가하기 (2026)](pages/07-9-nh-alt-credit.md)
 - [08. AI 시대의 가명정보](pages/08-ai-era.md)
   - [08-1. LLM에 개인정보를 입력할 때의 위험](pages/08-1-llm-risk.md)
   - [08-2. AI로 식별자 자동 탐지하기](pages/08-2-ai-detection.md)
